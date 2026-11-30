@@ -1,0 +1,1544 @@
+{
+ "report_version": "1.1",
+ "week": "2026-W48",
+ "from": "2026-11-23T00:00:00+00:00",
+ "to": "2026-11-30T00:00:00+00:00",
+ "generated_at": "2026-11-30T00:22:10.898094+00:00",
+ "baselines": {
+  "vrs_calibrated": "Valve's expectation from VRS points, logit scaled (50% without points)",
+  "elo_name": "Elo by team name over results known before the forecast",
+  "frozen": "config/models/baselines.yaml, fitted on series before 2025-07-01"
+ },
+ "week_summary": {
+  "model": {
+   "n": 80,
+   "log_loss": {
+    "value": 0.6767,
+    "low": 0.6046,
+    "high": 0.7507
+   },
+   "brier": {
+    "value": 0.2392,
+    "low": 0.2069,
+    "high": 0.2719
+   },
+   "accuracy": {
+    "value": 0.6125,
+    "low": 0.5125,
+    "high": 0.725
+   },
+   "ece": 0.0692,
+   "favourite": {
+    "forecast": 0.623,
+    "won": 0.6125
+   }
+  },
+  "against": {
+   "vrs_calibrated": {
+    "log_loss": 0.6893,
+    "model_minus": {
+     "value": -0.0126,
+     "low": -0.0514,
+     "high": 0.0213
+    }
+   },
+   "elo_name": {
+    "log_loss": 0.6949,
+    "model_minus": {
+     "value": -0.0182,
+     "low": -0.0881,
+     "high": 0.0424
+    }
+   },
+   "coin": {
+    "log_loss": 0.6931,
+    "model_minus": {
+     "value": -0.0165,
+     "low": -0.0886,
+     "high": 0.0576
+    }
+   }
+  }
+ },
+ "to_date": {
+  "model": {
+   "n": 401,
+   "log_loss": {
+    "value": 0.6538,
+    "low": 0.6178,
+    "high": 0.6936
+   },
+   "brier": {
+    "value": 0.2311,
+    "low": 0.2147,
+    "high": 0.2488
+   },
+   "accuracy": {
+    "value": 0.606,
+    "low": 0.5561,
+    "high": 0.6534
+   },
+   "ece": 0.0514,
+   "favourite": {
+    "forecast": 0.6562,
+    "won": 0.606
+   }
+  },
+  "against": {
+   "vrs_calibrated": {
+    "log_loss": 0.6664,
+    "model_minus": {
+     "value": -0.0126,
+     "low": -0.0322,
+     "high": 0.0083
+    }
+   },
+   "elo_name": {
+    "log_loss": 0.6529,
+    "model_minus": {
+     "value": 0.0009,
+     "low": -0.0221,
+     "high": 0.0224
+    }
+   },
+   "coin": {
+    "log_loss": 0.6931,
+    "model_minus": {
+     "value": -0.0394,
+     "low": -0.0753,
+     "high": 0.0005
+    }
+   }
+  }
+ },
+ "to_date_by_tier": {
+  "global_top30": {
+   "model": {
+    "n": 118,
+    "log_loss": {
+     "value": 0.6642,
+     "low": 0.6122,
+     "high": 0.7153
+    },
+    "brier": {
+     "value": 0.2355,
+     "low": 0.2111,
+     "high": 0.2593
+    },
+    "accuracy": {
+     "value": 0.6017,
+     "low": 0.5169,
+     "high": 0.6949
+    },
+    "ece": 0.0423,
+    "favourite": {
+     "forecast": 0.6241,
+     "won": 0.6017
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6742,
+     "model_minus": {
+      "value": -0.01,
+      "low": -0.0393,
+      "high": 0.0203
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6637,
+     "model_minus": {
+      "value": 0.0005,
+      "low": -0.0259,
+      "high": 0.027
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.029,
+      "low": -0.0809,
+      "high": 0.0222
+     }
+    }
+   }
+  },
+  "global_31_70": {
+   "model": {
+    "n": 148,
+    "log_loss": {
+     "value": 0.6943,
+     "low": 0.6416,
+     "high": 0.7455
+    },
+    "brier": {
+     "value": 0.2504,
+     "low": 0.2264,
+     "high": 0.2737
+    },
+    "accuracy": {
+     "value": 0.5203,
+     "low": 0.4392,
+     "high": 0.6014
+    },
+    "ece": 0.1124,
+    "favourite": {
+     "forecast": 0.6281,
+     "won": 0.5203
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.7042,
+     "model_minus": {
+      "value": -0.0099,
+      "low": -0.042,
+      "high": 0.023
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6757,
+     "model_minus": {
+      "value": 0.0186,
+      "low": -0.0104,
+      "high": 0.0479
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": 0.0012,
+      "low": -0.0515,
+      "high": 0.0524
+     }
+    }
+   }
+  },
+  "regional": {
+   "model": {
+    "n": 135,
+    "log_loss": {
+     "value": 0.6003,
+     "low": 0.5228,
+     "high": 0.6824
+    },
+    "brier": {
+     "value": 0.206,
+     "low": 0.1721,
+     "high": 0.241
+    },
+    "accuracy": {
+     "value": 0.7037,
+     "low": 0.6296,
+     "high": 0.7778
+    },
+    "ece": 0.0662,
+    "favourite": {
+     "forecast": 0.7149,
+     "won": 0.7037
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6181,
+     "model_minus": {
+      "value": -0.0178,
+      "low": -0.056,
+      "high": 0.0203
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6186,
+     "model_minus": {
+      "value": -0.0183,
+      "low": -0.0737,
+      "high": 0.0295
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.0928,
+      "low": -0.1703,
+      "high": -0.0107
+     }
+    }
+   }
+  }
+ },
+ "to_date_calibration": [
+  {
+   "bin_low": 0.0,
+   "bin_high": 0.1,
+   "n": 4,
+   "mean_forecast": 0.05987500000000001,
+   "observed_rate": 0.0
+  },
+  {
+   "bin_low": 0.1,
+   "bin_high": 0.2,
+   "n": 39,
+   "mean_forecast": 0.1599846153846154,
+   "observed_rate": 0.28205128205128205
+  },
+  {
+   "bin_low": 0.2,
+   "bin_high": 0.30000000000000004,
+   "n": 83,
+   "mean_forecast": 0.25770602409638554,
+   "observed_rate": 0.30120481927710846
+  },
+  {
+   "bin_low": 0.30000000000000004,
+   "bin_high": 0.4,
+   "n": 127,
+   "mean_forecast": 0.34858267716535435,
+   "observed_rate": 0.3700787401574803
+  },
+  {
+   "bin_low": 0.4,
+   "bin_high": 0.5,
+   "n": 148,
+   "mean_forecast": 0.4442081081081081,
+   "observed_rate": 0.5067567567567568
+  },
+  {
+   "bin_low": 0.5,
+   "bin_high": 0.6000000000000001,
+   "n": 148,
+   "mean_forecast": 0.5557918918918918,
+   "observed_rate": 0.49324324324324326
+  },
+  {
+   "bin_low": 0.6000000000000001,
+   "bin_high": 0.7000000000000001,
+   "n": 127,
+   "mean_forecast": 0.6514173228346457,
+   "observed_rate": 0.6299212598425197
+  },
+  {
+   "bin_low": 0.7000000000000001,
+   "bin_high": 0.8,
+   "n": 82,
+   "mean_forecast": 0.741590243902439,
+   "observed_rate": 0.6951219512195121
+  },
+  {
+   "bin_low": 0.8,
+   "bin_high": 0.9,
+   "n": 40,
+   "mean_forecast": 0.8390150000000001,
+   "observed_rate": 0.725
+  },
+  {
+   "bin_low": 0.9,
+   "bin_high": 1.0,
+   "n": 4,
+   "mean_forecast": 0.940125,
+   "observed_rate": 1.0
+  }
+ ],
+ "series": [
+  {
+   "match_id": "2873478948e796b7",
+   "prediction_id": "20261111T121914Z-2873478948e796b7",
+   "start_time": "2026-11-24T04:00:00+00:00",
+   "settled_at": "2026-11-24T05:20:31.929061+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "HEROIC",
+   "team_b": "Imperial Esports",
+   "team_a_won": 0,
+   "p_model": 0.5619,
+   "p_vrs_calibrated": 0.5827,
+   "p_elo_name": 0.5372,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6fa4e9b15cebd0fc",
+   "prediction_id": "20261111T121914Z-6fa4e9b15cebd0fc",
+   "start_time": "2026-11-24T04:00:00+00:00",
+   "settled_at": "2026-11-24T05:20:31.929061+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "9z Team",
+   "team_b": "Lynn Vision Gaming",
+   "team_a_won": 0,
+   "p_model": 0.5681,
+   "p_vrs_calibrated": 0.6282,
+   "p_elo_name": 0.4069,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "0d3955b96e324e90",
+   "prediction_id": "20261111T121914Z-0d3955b96e324e90",
+   "start_time": "2026-11-24T05:00:00+00:00",
+   "settled_at": "2026-11-24T06:20:54.763278+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Ninjas in Pyjamas",
+   "team_b": "M80",
+   "team_a_won": 1,
+   "p_model": 0.5992,
+   "p_vrs_calibrated": 0.544,
+   "p_elo_name": 0.695,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6d381148194f3486",
+   "prediction_id": "20261111T121914Z-6d381148194f3486",
+   "start_time": "2026-11-24T05:00:00+00:00",
+   "settled_at": "2026-11-24T06:20:54.763278+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "100 Thieves",
+   "team_b": "Chinggis Warriors",
+   "team_a_won": 1,
+   "p_model": 0.7209,
+   "p_vrs_calibrated": 0.6369,
+   "p_elo_name": 0.7537,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "19c0ef6b4c2926a2",
+   "prediction_id": "20261111T121914Z-19c0ef6b4c2926a2",
+   "start_time": "2026-11-24T07:00:00+00:00",
+   "settled_at": "2026-11-24T09:19:01.424318+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "FaZe Clan",
+   "team_b": "Wildcard",
+   "team_a_won": 0,
+   "p_model": 0.5613,
+   "p_vrs_calibrated": 0.5862,
+   "p_elo_name": 0.5976,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "cb1de2ae416f02fc",
+   "prediction_id": "20261111T121914Z-cb1de2ae416f02fc",
+   "start_time": "2026-11-24T07:00:00+00:00",
+   "settled_at": "2026-11-24T09:19:01.424318+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Eternal Fire",
+   "team_b": "FlyQuest",
+   "team_a_won": 0,
+   "p_model": 0.6758,
+   "p_vrs_calibrated": 0.6127,
+   "p_elo_name": 0.5573,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "bae7ad69b630f3ea",
+   "prediction_id": "20261121T011922Z-bae7ad69b630f3ea",
+   "start_time": "2026-11-23T01:00:00+00:00",
+   "settled_at": "2026-11-23T12:20:09.344732+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "regain",
+   "team_b": "Iowa Stormboar",
+   "team_a_won": 1,
+   "p_model": 0.6768,
+   "p_vrs_calibrated": 0.5188,
+   "p_elo_name": 0.5394,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "dfec7369e55c3047",
+   "prediction_id": "20261122T032043Z-dfec7369e55c3047",
+   "start_time": "2026-11-24T02:30:00+00:00",
+   "settled_at": "2026-11-24T07:19:34.197349+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Without a Roof",
+   "team_b": "FarmVille",
+   "team_a_won": 1,
+   "p_model": 0.8326,
+   "p_vrs_calibrated": 0.7291,
+   "p_elo_name": 0.8752,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "1e672bf18e3f7a64",
+   "prediction_id": "20261122T062027Z-1e672bf18e3f7a64",
+   "start_time": "2026-11-24T06:00:00+00:00",
+   "settled_at": "2026-11-24T07:19:34.197349+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "PARIVISION",
+   "team_b": "DENDELE CS",
+   "team_a_won": 1,
+   "p_model": 0.5805,
+   "p_vrs_calibrated": 0.555,
+   "p_elo_name": 0.5948,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "49af521ee863e991",
+   "prediction_id": "20261122T062027Z-49af521ee863e991",
+   "start_time": "2026-11-24T06:00:00+00:00",
+   "settled_at": "2026-11-24T07:19:34.197349+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Team Liquid",
+   "team_b": "BC.Game Esports",
+   "team_a_won": 1,
+   "p_model": 0.6853,
+   "p_vrs_calibrated": 0.6105,
+   "p_elo_name": 0.7573,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "5f5c1d3b137f50e3",
+   "prediction_id": "20261122T102010Z-5f5c1d3b137f50e3",
+   "start_time": "2026-11-22T21:00:00+00:00",
+   "settled_at": "2026-11-23T00:18:48.400365+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "MEIA NOITE",
+   "team_b": "RUSH Gaming",
+   "team_a_won": 0,
+   "p_model": 0.2307,
+   "p_vrs_calibrated": 0.5,
+   "p_elo_name": 0.6316,
+   "vrs_points_both": false
+  },
+  {
+   "match_id": "0f6bf4e635159464",
+   "prediction_id": "20261122T132013Z-0f6bf4e635159464",
+   "start_time": "2026-11-23T01:00:00+00:00",
+   "settled_at": "2026-11-24T07:19:34.197349+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Marsborne",
+   "team_b": "Overtake Sector",
+   "team_a_won": 1,
+   "p_model": 0.5434,
+   "p_vrs_calibrated": 0.5776,
+   "p_elo_name": 0.59,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "81d46c9b56a1727a",
+   "prediction_id": "20261123T021913Z-81d46c9b56a1727a",
+   "start_time": "2026-11-26T09:00:00+00:00",
+   "settled_at": "2026-11-26T17:19:43.685892+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Natus Vincere Junior",
+   "team_b": "WOPA Esport",
+   "team_a_won": 0,
+   "p_model": 0.4522,
+   "p_vrs_calibrated": 0.5833,
+   "p_elo_name": 0.4081,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c3e538dd855f65ca",
+   "prediction_id": "20261123T031849Z-c3e538dd855f65ca",
+   "start_time": "2026-11-24T02:00:00+00:00",
+   "settled_at": "2026-11-24T07:19:34.197349+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Villainous",
+   "team_b": "Wanted Goons",
+   "team_a_won": 1,
+   "p_model": 0.6809,
+   "p_vrs_calibrated": 0.5364,
+   "p_elo_name": 0.6374,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "fb6657fc38d0707e",
+   "prediction_id": "20261123T111945Z-fb6657fc38d0707e",
+   "start_time": "2026-11-23T12:00:00+00:00",
+   "settled_at": "2026-11-23T16:22:13.089744+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Virtus.pro",
+   "team_b": "Iberian Soul",
+   "team_a_won": 1,
+   "p_model": 0.5393,
+   "p_vrs_calibrated": 0.5764,
+   "p_elo_name": 0.7172,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "11f7f60310a3a776",
+   "prediction_id": "20261124T041902Z-11f7f60310a3a776",
+   "start_time": "2026-11-24T08:30:00+00:00",
+   "settled_at": "2026-11-25T18:19:32.707665+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Madlikewizards",
+   "team_b": "KZG",
+   "team_a_won": 0,
+   "p_model": 0.3915,
+   "p_vrs_calibrated": 0.3773,
+   "p_elo_name": 0.5799,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a0685933a0827102",
+   "prediction_id": "20261124T052031Z-a0685933a0827102",
+   "start_time": "2026-11-25T02:00:00+00:00",
+   "settled_at": "2026-11-25T07:19:01.548860+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Club 333",
+   "team_b": "Exodia",
+   "team_a_won": 0,
+   "p_model": 0.7369,
+   "p_vrs_calibrated": 0.6445,
+   "p_elo_name": 0.7968,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "717b18fbec34a7f0",
+   "prediction_id": "20261124T091901Z-717b18fbec34a7f0",
+   "start_time": "2026-11-24T10:00:00+00:00",
+   "settled_at": "2026-11-24T11:00:19.195034+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "9z Team",
+   "team_b": "M80",
+   "team_a_won": 0,
+   "p_model": 0.4408,
+   "p_vrs_calibrated": 0.5006,
+   "p_elo_name": 0.4499,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "3a10e8801cbfc000",
+   "prediction_id": "20261124T091901Z-3a10e8801cbfc000",
+   "start_time": "2026-11-24T10:00:00+00:00",
+   "settled_at": "2026-11-24T12:19:18.081033+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "100 Thieves",
+   "team_b": "Imperial Esports",
+   "team_a_won": 0,
+   "p_model": 0.5597,
+   "p_vrs_calibrated": 0.5614,
+   "p_elo_name": 0.5119,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c6512f2ce21d107c",
+   "prediction_id": "20261124T091901Z-c6512f2ce21d107c",
+   "start_time": "2026-11-24T11:00:00+00:00",
+   "settled_at": "2026-11-24T12:19:18.081033+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Eternal Fire",
+   "team_b": "DENDELE CS",
+   "team_a_won": 1,
+   "p_model": 0.5574,
+   "p_vrs_calibrated": 0.5276,
+   "p_elo_name": 0.6538,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f169ba6c943d335f",
+   "prediction_id": "20261124T091901Z-f169ba6c943d335f",
+   "start_time": "2026-11-24T11:00:00+00:00",
+   "settled_at": "2026-11-24T12:19:18.081033+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "PARIVISION",
+   "team_b": "FlyQuest",
+   "team_a_won": 0,
+   "p_model": 0.6584,
+   "p_vrs_calibrated": 0.6386,
+   "p_elo_name": 0.5504,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "3d920da2af2674c1",
+   "prediction_id": "20261124T091901Z-3d920da2af2674c1",
+   "start_time": "2026-11-24T12:00:00+00:00",
+   "settled_at": "2026-11-24T13:20:39.098540+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Team Liquid",
+   "team_b": "Wildcard",
+   "team_a_won": 1,
+   "p_model": 0.5779,
+   "p_vrs_calibrated": 0.5799,
+   "p_elo_name": 0.5682,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "79d45829b550d363",
+   "prediction_id": "20261124T091901Z-79d45829b550d363",
+   "start_time": "2026-11-24T12:00:00+00:00",
+   "settled_at": "2026-11-24T13:20:39.098540+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "FaZe Clan",
+   "team_b": "BC.Game Esports",
+   "team_a_won": 1,
+   "p_model": 0.6662,
+   "p_vrs_calibrated": 0.6166,
+   "p_elo_name": 0.7432,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "0bdf5594b57257c3",
+   "prediction_id": "20261124T132039Z-0bdf5594b57257c3",
+   "start_time": "2026-11-25T06:00:00+00:00",
+   "settled_at": "2026-11-25T07:19:01.548860+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Eternal Fire",
+   "team_b": "100 Thieves",
+   "team_a_won": 1,
+   "p_model": 0.4819,
+   "p_vrs_calibrated": 0.5012,
+   "p_elo_name": 0.5551,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "9b8768e08442d2f1",
+   "prediction_id": "20261124T132039Z-9b8768e08442d2f1",
+   "start_time": "2026-11-25T06:00:00+00:00",
+   "settled_at": "2026-11-25T07:19:01.548860+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "HEROIC",
+   "team_b": "M80",
+   "team_a_won": 0,
+   "p_model": 0.4887,
+   "p_vrs_calibrated": 0.5346,
+   "p_elo_name": 0.58,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "8550541b8c04e5b6",
+   "prediction_id": "20261124T132039Z-8550541b8c04e5b6",
+   "start_time": "2026-11-25T07:00:00+00:00",
+   "settled_at": "2026-11-25T08:20:42.198044+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "PARIVISION",
+   "team_b": "FaZe Clan",
+   "team_a_won": 1,
+   "p_model": 0.552,
+   "p_vrs_calibrated": 0.5123,
+   "p_elo_name": 0.6047,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a030949acf7e5065",
+   "prediction_id": "20261124T132039Z-a030949acf7e5065",
+   "start_time": "2026-11-25T07:00:00+00:00",
+   "settled_at": "2026-11-25T08:20:42.198044+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Wildcard",
+   "team_b": "Lynn Vision Gaming",
+   "team_a_won": 0,
+   "p_model": 0.5827,
+   "p_vrs_calibrated": 0.5724,
+   "p_elo_name": 0.44,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "2938510f82484f09",
+   "prediction_id": "20261124T132039Z-2938510f82484f09",
+   "start_time": "2026-11-25T08:00:00+00:00",
+   "settled_at": "2026-11-25T10:19:17.610652+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "9z Team",
+   "team_b": "DENDELE CS",
+   "team_a_won": 1,
+   "p_model": 0.4635,
+   "p_vrs_calibrated": 0.5141,
+   "p_elo_name": 0.4295,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "113fdc1bffe6b815",
+   "prediction_id": "20261124T132039Z-113fdc1bffe6b815",
+   "start_time": "2026-11-25T08:00:00+00:00",
+   "settled_at": "2026-11-25T11:19:16.356022+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Imperial Esports",
+   "team_b": "FlyQuest",
+   "team_a_won": 0,
+   "p_model": 0.5788,
+   "p_vrs_calibrated": 0.5516,
+   "p_elo_name": 0.4751,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "47097f5072f7ee4d",
+   "prediction_id": "20261124T132039Z-47097f5072f7ee4d",
+   "start_time": "2026-11-25T10:30:00+00:00",
+   "settled_at": "2026-11-25T13:19:40.340590+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "BC.Game Esports",
+   "team_b": "Chinggis Warriors",
+   "team_a_won": 0,
+   "p_model": 0.566,
+   "p_vrs_calibrated": 0.5381,
+   "p_elo_name": 0.4494,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c30823c4f20f6a68",
+   "prediction_id": "20261124T132039Z-c30823c4f20f6a68",
+   "start_time": "2026-11-25T10:30:00+00:00",
+   "settled_at": "2026-11-25T14:19:35.904543+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Ninjas in Pyjamas",
+   "team_b": "Team Liquid",
+   "team_a_won": 1,
+   "p_model": 0.4277,
+   "p_vrs_calibrated": 0.5212,
+   "p_elo_name": 0.6173,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6ef343d1f816fe2a",
+   "prediction_id": "20261124T182046Z-6ef343d1f816fe2a",
+   "start_time": "2026-11-25T09:00:00+00:00",
+   "settled_at": "2026-11-25T17:19:54.283413+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team Spirit Academy",
+   "team_b": "Quintessence",
+   "team_a_won": 1,
+   "p_model": 0.6886,
+   "p_vrs_calibrated": 0.6531,
+   "p_elo_name": 0.6783,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "5ebe60cbc06eb178",
+   "prediction_id": "20261125T041856Z-5ebe60cbc06eb178",
+   "start_time": "2026-11-26T01:00:00+00:00",
+   "settled_at": "2026-11-26T06:19:35.273129+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Elusive",
+   "team_b": "Villainous",
+   "team_a_won": 1,
+   "p_model": 0.3351,
+   "p_vrs_calibrated": 0.4247,
+   "p_elo_name": 0.5216,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "dc6ae08726cb66ff",
+   "prediction_id": "20261125T131940Z-dc6ae08726cb66ff",
+   "start_time": "2026-11-25T15:00:00+00:00",
+   "settled_at": "2026-11-25T18:19:32.707665+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team ACES",
+   "team_b": "MAYBE",
+   "team_a_won": 1,
+   "p_model": 0.7827,
+   "p_vrs_calibrated": 0.7092,
+   "p_elo_name": 0.8378,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "8afda9ba4fcb5c91",
+   "prediction_id": "20261125T131940Z-8afda9ba4fcb5c91",
+   "start_time": "2026-11-25T18:00:00+00:00",
+   "settled_at": "2026-11-25T22:19:35.011428+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Aimclub",
+   "team_b": "Noir Verse",
+   "team_a_won": 1,
+   "p_model": 0.6749,
+   "p_vrs_calibrated": 0.6803,
+   "p_elo_name": 0.5456,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "0905ed1d08e6635e",
+   "prediction_id": "20261125T131940Z-0905ed1d08e6635e",
+   "start_time": "2026-11-26T09:00:00+00:00",
+   "settled_at": "2026-11-26T12:19:43.208787+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "FORZE Reload",
+   "team_b": "Drama Esports",
+   "team_a_won": 1,
+   "p_model": 0.7354,
+   "p_vrs_calibrated": 0.7014,
+   "p_elo_name": 0.8339,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f945e2759afa676c",
+   "prediction_id": "20261125T131940Z-f945e2759afa676c",
+   "start_time": "2026-11-26T15:00:00+00:00",
+   "settled_at": "2026-11-26T17:19:43.685892+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "BAKS Esports",
+   "team_b": "Nordic Partners Gaming",
+   "team_a_won": 1,
+   "p_model": 0.7132,
+   "p_vrs_calibrated": 0.5896,
+   "p_elo_name": 0.5853,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "17bde4d6f1bde5ef",
+   "prediction_id": "20261125T141935Z-17bde4d6f1bde5ef",
+   "start_time": "2026-11-26T06:00:00+00:00",
+   "settled_at": "2026-11-26T09:19:09.008814+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "HEROIC",
+   "team_b": "FaZe Clan",
+   "team_a_won": 1,
+   "p_model": 0.4589,
+   "p_vrs_calibrated": 0.5053,
+   "p_elo_name": 0.556,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "fcf26765acd06fb9",
+   "prediction_id": "20261125T141935Z-fcf26765acd06fb9",
+   "start_time": "2026-11-26T06:00:00+00:00",
+   "settled_at": "2026-11-26T09:19:09.008814+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "M80",
+   "team_b": "Eternal Fire",
+   "team_a_won": 0,
+   "p_model": 0.4108,
+   "p_vrs_calibrated": 0.4859,
+   "p_elo_name": 0.38,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "1b8c36ab19e89f0f",
+   "prediction_id": "20261125T141935Z-1b8c36ab19e89f0f",
+   "start_time": "2026-11-26T08:30:00+00:00",
+   "settled_at": "2026-11-26T12:19:43.208787+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Lynn Vision Gaming",
+   "team_b": "PARIVISION",
+   "team_a_won": 0,
+   "p_model": 0.3152,
+   "p_vrs_calibrated": 0.3342,
+   "p_elo_name": 0.4379,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "87ef397dc0578a69",
+   "prediction_id": "20261125T141935Z-87ef397dc0578a69",
+   "start_time": "2026-11-26T08:30:00+00:00",
+   "settled_at": "2026-11-26T12:19:43.208787+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "100 Thieves",
+   "team_b": "9z Team",
+   "team_a_won": 1,
+   "p_model": 0.5673,
+   "p_vrs_calibrated": 0.5123,
+   "p_elo_name": 0.6165,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "946d604d6caa58ff",
+   "prediction_id": "20261125T141935Z-946d604d6caa58ff",
+   "start_time": "2026-11-26T11:00:00+00:00",
+   "settled_at": "2026-11-26T14:19:40.322061+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Imperial Esports",
+   "team_b": "Team Liquid",
+   "team_a_won": 0,
+   "p_model": 0.4482,
+   "p_vrs_calibrated": 0.4288,
+   "p_elo_name": 0.5532,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "5e12aa9c4919dde3",
+   "prediction_id": "20261125T141935Z-5e12aa9c4919dde3",
+   "start_time": "2026-11-26T11:00:00+00:00",
+   "settled_at": "2026-11-26T16:22:14.827281+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Wildcard",
+   "team_b": "Chinggis Warriors",
+   "team_a_won": 1,
+   "p_model": 0.7312,
+   "p_vrs_calibrated": 0.5695,
+   "p_elo_name": 0.6088,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "2bda966006925929",
+   "prediction_id": "20261125T171954Z-2bda966006925929",
+   "start_time": "2026-11-26T15:00:00+00:00",
+   "settled_at": "2026-11-26T20:19:36.033037+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team Spirit Academy",
+   "team_b": "Noir Verse",
+   "team_a_won": 1,
+   "p_model": 0.7076,
+   "p_vrs_calibrated": 0.6658,
+   "p_elo_name": 0.7823,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a5f235de53624f29",
+   "prediction_id": "20261125T181932Z-a5f235de53624f29",
+   "start_time": "2026-11-26T08:30:00+00:00",
+   "settled_at": "2026-11-26T12:19:43.208787+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team Abyssal",
+   "team_b": "KZG",
+   "team_a_won": 1,
+   "p_model": 0.5944,
+   "p_vrs_calibrated": 0.6232,
+   "p_elo_name": 0.7812,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "d8a3414d0129aea2",
+   "prediction_id": "20261126T151954Z-d8a3414d0129aea2",
+   "start_time": "2026-11-27T06:00:00+00:00",
+   "settled_at": "2026-11-27T08:19:14.470930+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Lynn Vision Gaming",
+   "team_b": "HEROIC",
+   "team_a_won": 1,
+   "p_model": 0.3537,
+   "p_vrs_calibrated": 0.3405,
+   "p_elo_name": 0.4661,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7030ca559595983d",
+   "prediction_id": "20261126T151954Z-7030ca559595983d",
+   "start_time": "2026-11-27T11:00:00+00:00",
+   "settled_at": "2026-11-27T15:19:29.212043+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "M80",
+   "team_b": "100 Thieves",
+   "team_a_won": 0,
+   "p_model": 0.4758,
+   "p_vrs_calibrated": 0.4871,
+   "p_elo_name": 0.4419,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c02035733b79aed9",
+   "prediction_id": "20261126T162214Z-c02035733b79aed9",
+   "start_time": "2026-11-27T08:30:00+00:00",
+   "settled_at": "2026-11-27T12:21:42.309805+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Imperial Esports",
+   "team_b": "Wildcard",
+   "team_a_won": 1,
+   "p_model": 0.5898,
+   "p_vrs_calibrated": 0.5088,
+   "p_elo_name": 0.6144,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "fc12ef2f45600e6b",
+   "prediction_id": "20261126T191953Z-fc12ef2f45600e6b",
+   "start_time": "2026-11-27T09:00:00+00:00",
+   "settled_at": "2026-11-27T15:19:29.212043+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Hype Tech",
+   "team_b": "WRAITH PCIFIC",
+   "team_a_won": 0,
+   "p_model": 0.6358,
+   "p_vrs_calibrated": 0.5986,
+   "p_elo_name": 0.7274,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6c855ab460b6fd68",
+   "prediction_id": "20261127T021957Z-6c855ab460b6fd68",
+   "start_time": "2026-11-29T02:00:00+00:00",
+   "settled_at": "2026-11-29T13:20:31.687341+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "New Legends",
+   "team_b": "EMPIRE",
+   "team_a_won": 0,
+   "p_model": 0.3993,
+   "p_vrs_calibrated": 0.3718,
+   "p_elo_name": 0.2732,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "e6f958d41c18e5dd",
+   "prediction_id": "20261127T021957Z-e6f958d41c18e5dd",
+   "start_time": "2026-11-29T02:00:00+00:00",
+   "settled_at": "2026-11-29T13:20:31.687341+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Villainous",
+   "team_b": "EXODIA",
+   "team_a_won": 0,
+   "p_model": 0.8092,
+   "p_vrs_calibrated": 0.6673,
+   "p_elo_name": 0.7777,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7e5b9102a3358ca5",
+   "prediction_id": "20261127T151929Z-7e5b9102a3358ca5",
+   "start_time": "2026-11-28T09:00:00+00:00",
+   "settled_at": "2026-11-28T12:19:31.993011+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "FORZE Reload",
+   "team_b": "Leo Team",
+   "team_a_won": 0,
+   "p_model": 0.6724,
+   "p_vrs_calibrated": 0.5816,
+   "p_elo_name": 0.721,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "eaf0c3f39df1da92",
+   "prediction_id": "20261127T151929Z-eaf0c3f39df1da92",
+   "start_time": "2026-11-28T18:00:00+00:00",
+   "settled_at": "2026-11-28T22:20:11.065324+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Aimclub",
+   "team_b": "Team Spirit Academy",
+   "team_a_won": 0,
+   "p_model": 0.4108,
+   "p_vrs_calibrated": 0.5165,
+   "p_elo_name": 0.2504,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "292e8cbf4831a3f5",
+   "prediction_id": "20261127T161852Z-292e8cbf4831a3f5",
+   "start_time": "2026-11-28T04:00:00+00:00",
+   "settled_at": "2026-11-28T05:19:01.845422+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "FUT Esports",
+   "team_b": "FlyQuest",
+   "team_a_won": 1,
+   "p_model": 0.6702,
+   "p_vrs_calibrated": 0.7207,
+   "p_elo_name": 0.5371,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c7c142c02dd45a90",
+   "prediction_id": "20261127T161852Z-c7c142c02dd45a90",
+   "start_time": "2026-11-28T04:00:00+00:00",
+   "settled_at": "2026-11-28T05:19:01.845422+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "The MongolZ",
+   "team_b": "Lynn Vision Gaming",
+   "team_a_won": 1,
+   "p_model": 0.6429,
+   "p_vrs_calibrated": 0.6626,
+   "p_elo_name": 0.692,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "0d6b1a60cfbd8167",
+   "prediction_id": "20261127T161852Z-0d6b1a60cfbd8167",
+   "start_time": "2026-11-28T05:00:00+00:00",
+   "settled_at": "2026-11-28T06:19:21.596141+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Astralis",
+   "team_b": "Imperial Esports",
+   "team_a_won": 1,
+   "p_model": 0.5503,
+   "p_vrs_calibrated": 0.5964,
+   "p_elo_name": 0.506,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a75819a2e92b6e27",
+   "prediction_id": "20261127T161852Z-a75819a2e92b6e27",
+   "start_time": "2026-11-28T05:00:00+00:00",
+   "settled_at": "2026-11-28T06:19:21.596141+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Nemiga Gaming",
+   "team_b": "Ninjas in Pyjamas",
+   "team_a_won": 0,
+   "p_model": 0.5887,
+   "p_vrs_calibrated": 0.5504,
+   "p_elo_name": 0.5624,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "124fff43636e2a14",
+   "prediction_id": "20261127T161852Z-124fff43636e2a14",
+   "start_time": "2026-11-28T06:00:00+00:00",
+   "settled_at": "2026-11-28T07:19:25.746871+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "G2 Esports",
+   "team_b": "Team Liquid",
+   "team_a_won": 1,
+   "p_model": 0.4815,
+   "p_vrs_calibrated": 0.5516,
+   "p_elo_name": 0.4557,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c16a8a453838888b",
+   "prediction_id": "20261127T161852Z-c16a8a453838888b",
+   "start_time": "2026-11-28T06:00:00+00:00",
+   "settled_at": "2026-11-28T07:19:25.746871+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "The One",
+   "team_b": "Eternal Fire",
+   "team_a_won": 1,
+   "p_model": 0.1789,
+   "p_vrs_calibrated": 0.0901,
+   "p_elo_name": 0.0251,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "e243af70c34caa11",
+   "prediction_id": "20261127T161852Z-e243af70c34caa11",
+   "start_time": "2026-11-28T06:00:00+00:00",
+   "settled_at": "2026-11-28T07:19:25.746871+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "1w Team",
+   "team_b": "Eternal Fire",
+   "team_a_won": 1,
+   "p_model": 0.486,
+   "p_vrs_calibrated": 0.5498,
+   "p_elo_name": 0.4872,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a0a35320861f328d",
+   "prediction_id": "20261127T161852Z-a0a35320861f328d",
+   "start_time": "2026-11-28T07:00:00+00:00",
+   "settled_at": "2026-11-28T08:22:15.294743+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Natus Vincere",
+   "team_b": "PARIVISION",
+   "team_a_won": 1,
+   "p_model": 0.5766,
+   "p_vrs_calibrated": 0.517,
+   "p_elo_name": 0.6202,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "8174737c975c2181",
+   "prediction_id": "20261127T161852Z-8174737c975c2181",
+   "start_time": "2026-11-28T07:00:00+00:00",
+   "settled_at": "2026-11-28T09:19:15.954086+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "MIBR",
+   "team_b": "100 Thieves",
+   "team_a_won": 0,
+   "p_model": 0.4855,
+   "p_vrs_calibrated": 0.5206,
+   "p_elo_name": 0.4734,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "08837b52634388e0",
+   "prediction_id": "20261128T091915Z-08837b52634388e0",
+   "start_time": "2026-11-28T09:20:00+00:00",
+   "settled_at": "2026-11-28T10:19:09.183960+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Nemiga Gaming",
+   "team_b": "Lynn Vision Gaming",
+   "team_a_won": 1,
+   "p_model": 0.659,
+   "p_vrs_calibrated": 0.7111,
+   "p_elo_name": 0.6605,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "3311fe3b5ac295c4",
+   "prediction_id": "20261128T091915Z-3311fe3b5ac295c4",
+   "start_time": "2026-11-28T09:20:00+00:00",
+   "settled_at": "2026-11-28T10:19:09.183960+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "G2 Esports",
+   "team_b": "Ninjas in Pyjamas",
+   "team_a_won": 1,
+   "p_model": 0.4236,
+   "p_vrs_calibrated": 0.5305,
+   "p_elo_name": 0.3507,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "4ea7e1e3eb1c37a0",
+   "prediction_id": "20261128T091915Z-4ea7e1e3eb1c37a0",
+   "start_time": "2026-11-28T10:30:00+00:00",
+   "settled_at": "2026-11-28T12:19:31.993011+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Team Liquid",
+   "team_b": "Eternal Fire",
+   "team_a_won": 1,
+   "p_model": 0.446,
+   "p_vrs_calibrated": 0.5088,
+   "p_elo_name": 0.3978,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "80251e327c0f9a43",
+   "prediction_id": "20261128T091915Z-80251e327c0f9a43",
+   "start_time": "2026-11-28T10:30:00+00:00",
+   "settled_at": "2026-11-28T12:19:31.993011+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "1w Team",
+   "team_b": "The MongolZ",
+   "team_a_won": 1,
+   "p_model": 0.4898,
+   "p_vrs_calibrated": 0.5258,
+   "p_elo_name": 0.4143,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "ed737333cf9b22a2",
+   "prediction_id": "20261128T091915Z-ed737333cf9b22a2",
+   "start_time": "2026-11-28T11:30:00+00:00",
+   "settled_at": "2026-11-28T13:05:21.157599+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "FUT Esports",
+   "team_b": "100 Thieves",
+   "team_a_won": 1,
+   "p_model": 0.6199,
+   "p_vrs_calibrated": 0.621,
+   "p_elo_name": 0.6542,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "290e145cb1a50532",
+   "prediction_id": "20261128T091915Z-290e145cb1a50532",
+   "start_time": "2026-11-28T11:30:00+00:00",
+   "settled_at": "2026-11-28T13:19:09.968091+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "MIBR",
+   "team_b": "Imperial Esports",
+   "team_a_won": 1,
+   "p_model": 0.5712,
+   "p_vrs_calibrated": 0.5816,
+   "p_elo_name": 0.5194,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "b2296b900d15cf9c",
+   "prediction_id": "20261128T091915Z-b2296b900d15cf9c",
+   "start_time": "2026-11-28T12:30:00+00:00",
+   "settled_at": "2026-11-28T14:18:51.880071+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Natus Vincere",
+   "team_b": "Astralis",
+   "team_a_won": 0,
+   "p_model": 0.6183,
+   "p_vrs_calibrated": 0.51,
+   "p_elo_name": 0.6473,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "4a7ae40c095f4951",
+   "prediction_id": "20261128T091915Z-4a7ae40c095f4951",
+   "start_time": "2026-11-28T12:30:00+00:00",
+   "settled_at": "2026-11-28T15:22:12.409135+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "FlyQuest",
+   "team_b": "PARIVISION",
+   "team_a_won": 1,
+   "p_model": 0.4122,
+   "p_vrs_calibrated": 0.3614,
+   "p_elo_name": 0.5007,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "eef88144394e18c1",
+   "prediction_id": "20261128T111928Z-eef88144394e18c1",
+   "start_time": "2026-11-28T18:00:00+00:00",
+   "settled_at": "2026-11-28T22:20:11.065324+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Revise",
+   "team_b": "FORZE Reload",
+   "team_a_won": 1,
+   "p_model": 0.1738,
+   "p_vrs_calibrated": 0.2237,
+   "p_elo_name": 0.1101,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "72128be67cbf2208",
+   "prediction_id": "20261128T152212Z-72128be67cbf2208",
+   "start_time": "2026-11-29T06:00:00+00:00",
+   "settled_at": "2026-11-29T07:20:24.807664+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Ninjas in Pyjamas",
+   "team_b": "MIBR",
+   "team_a_won": 1,
+   "p_model": 0.5887,
+   "p_vrs_calibrated": 0.5106,
+   "p_elo_name": 0.6089,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "ceb6aef17401ea2c",
+   "prediction_id": "20261128T152212Z-ceb6aef17401ea2c",
+   "start_time": "2026-11-29T06:00:00+00:00",
+   "settled_at": "2026-11-29T07:20:24.807664+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "100 Thieves",
+   "team_b": "Nemiga Gaming",
+   "team_a_won": 0,
+   "p_model": 0.3718,
+   "p_vrs_calibrated": 0.419,
+   "p_elo_name": 0.3697,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "56fcabdcae670601",
+   "prediction_id": "20261128T152212Z-56fcabdcae670601",
+   "start_time": "2026-11-29T07:00:00+00:00",
+   "settled_at": "2026-11-29T08:20:01.227072+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "The MongolZ",
+   "team_b": "FlyQuest",
+   "team_a_won": 1,
+   "p_model": 0.5871,
+   "p_vrs_calibrated": 0.6353,
+   "p_elo_name": 0.5952,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f336910cd8aec414",
+   "prediction_id": "20261128T152212Z-f336910cd8aec414",
+   "start_time": "2026-11-29T07:00:00+00:00",
+   "settled_at": "2026-11-29T08:20:01.227072+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "Natus Vincere",
+   "team_b": "Team Liquid",
+   "team_a_won": 1,
+   "p_model": 0.5899,
+   "p_vrs_calibrated": 0.5358,
+   "p_elo_name": 0.6651,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "9cdce0909f2635a1",
+   "prediction_id": "20261128T152212Z-9cdce0909f2635a1",
+   "start_time": "2026-11-29T08:00:00+00:00",
+   "settled_at": "2026-11-29T10:22:51.016801+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Eternal Fire",
+   "team_b": "Lynn Vision Gaming",
+   "team_a_won": 1,
+   "p_model": 0.6801,
+   "p_vrs_calibrated": 0.6407,
+   "p_elo_name": 0.5815,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c497ff77131d45cc",
+   "prediction_id": "20261128T152212Z-c497ff77131d45cc",
+   "start_time": "2026-11-29T08:00:00+00:00",
+   "settled_at": "2026-11-29T10:22:51.016801+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "G2 Esports",
+   "team_b": "1w Team",
+   "team_a_won": 1,
+   "p_model": 0.4617,
+   "p_vrs_calibrated": 0.5106,
+   "p_elo_name": 0.3761,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f203246c21b0a543",
+   "prediction_id": "20261128T152212Z-f203246c21b0a543",
+   "start_time": "2026-11-29T10:30:00+00:00",
+   "settled_at": "2026-11-29T13:20:31.687341+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.0",
+   "team_a": "FUT Esports",
+   "team_b": "Astralis",
+   "team_a_won": 1,
+   "p_model": 0.6534,
+   "p_vrs_calibrated": 0.5867,
+   "p_elo_name": 0.609,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "fd4d64a689402c45",
+   "prediction_id": "20261128T152212Z-fd4d64a689402c45",
+   "start_time": "2026-11-29T10:30:00+00:00",
+   "settled_at": "2026-11-29T14:20:18.380967+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Imperial Esports",
+   "team_b": "PARIVISION",
+   "team_a_won": 0,
+   "p_model": 0.3375,
+   "p_vrs_calibrated": 0.4104,
+   "p_elo_name": 0.3891,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6dabbffb20be1efc",
+   "prediction_id": "20261128T222011Z-6dabbffb20be1efc",
+   "start_time": "2026-11-29T15:00:00+00:00",
+   "settled_at": "2026-11-29T19:19:34.896356+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "QUAZAR",
+   "team_b": "Revise",
+   "team_a_won": 0,
+   "p_model": 0.8101,
+   "p_vrs_calibrated": 0.7949,
+   "p_elo_name": 0.8786,
+   "vrs_points_both": true
+  }
+ ],
+ "maps_to_date": null
+}
