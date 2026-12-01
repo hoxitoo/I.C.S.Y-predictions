@@ -35,14 +35,14 @@ Anyone can check the accuracy and calibration from the files alone: no account, 
 
 | Item | Details |
 |---|---|
-| **Forecast** | Probability that each team wins the series (`series_winner`) |
+| **Forecast** | Probability that each team wins the series (`series_winner`); for a Bo3 since 01.12.2026 also the probability that each map of the pool gets played (`map_played`, model `map_pool` 0.1.1) |
 | **Matches** | Upcoming matches on Liquipedia where at least one team is in the top 70 of any Valve Regional Standings ranking (global, Europe, Americas, Asia). Both teams need at least 5 series in the last 180 days. Liquipedia's match list shows only the next twenty or so matches, so the matches of running events and of qualifiers are also read from the tournament pages (since 19.11.2026), and teams and results the list lags behind on are filled from them |
 | **Not forecast** | Bo2 series (they can end 1:1), matches with an unknown opponent, teams without ranked history |
 | **Model** | `team_blend_roster` 0.3.0 since 01.11.2026 (0.2.2 from 30.10.2026, 0.2.1 from 26.10.2026, 0.2.0 from 18.10.2026, 0.1.0 before), details [below](#current-model) |
 | **Schedule** | Every hour at :17 UTC, started by an external scheduler (GitHub's own schedule starts runs hours late or skips them). A match is usually forecast days ahead, as soon as both teams are known |
 | **Telegram** | [t.me/ICSYpublic](https://t.me/ICSYpublic): new forecasts and results after every run, each linked to its journal line |
 | **Weekly reports** | [`reports/weekly/`](reports/weekly/) since 19.11.2026, described below |
-| **Coming next** | Map and player forecasts (kills, deaths, ADR with intervals) |
+| **Coming next** | Player forecasts (kills, deaths, ADR with intervals), maps in Bo1 and Bo5 |
 
 ## How it works
 
@@ -101,7 +101,7 @@ Every commit is made by a public workflow run with its own timestamped log on Gi
 {
   "prediction_id": "20261009T171700Z-1f0c3a9e5b7d2c41",
   "created_at": "2026-10-09T17:17:00+00:00",
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "model": {"name": "team_blend_roster", "version": "0.3.0",
             "params": {"roster_elo_k": 256.0, "vrs_scale": 0.42, "blend_roster_prev_lineup_weight_elo": 0.4,
                        "logit_scale": 1.275, "logit_scale_bo1": 0.875, "logit_tail": 3.0,
@@ -139,7 +139,7 @@ Every commit is made by a public workflow run with its own timestamped log on Gi
 
 ```json
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "match_id": "1f0c3a9e5b7d2c41",
   "settled_at": "2026-10-10T17:17:00+00:00",
   "source": "liquipedia",
@@ -166,6 +166,7 @@ Every commit is made by a public workflow run with its own timestamped log on Gi
 | `forecast.p_team_a` | Probability that `team_a` wins the series |
 | `confidence.index` | Reliability index 0–100. **Version 0:** data volume 50%, line-up stability 30%, rating data available 20%; capped at 90. Checked against outcomes in November 2026, it does not rank forecasts by how far they can be trusted, so the website and the Telegram channel stopped showing it on 20.11.2026; every line still carries it |
 | `scope_tier` | Coverage tier for separate calibration: `global_top30`, `global_31_70`, `regional` |
+| `map_played` | Optional, Bo3 only, since 1.1: `model` (`map_pool` with its frozen parameters), `p` — the probability that each map of the pool gets played (they add up to the expected number of maps, about 2.4), `p_popularity` — the reference published with it: the map's popularity alone. The pool comes from the data: maps of at least 3% of event Bo3 in 45 days and played in the last 14. Scored with the series' scored line against `outcome.maps`, only when the map list is complete (2:0 → 2 maps, 2:1 → 3) and not a forfeit; a played map outside the pool is not scored but counts against coverage. A new map model version does not re-forecast open matches |
 | `lineup_source` | In `model`: where the model takes the five players from. In each team: `liquipedia_event` (the event line-up) or `last_known` |
 | `outcome.winner` | `team_a`, `team_b` or `draw`, in the order given by `teams`; `null` if the match was not played |
 | `outcome.maps` | Since 0.4: every played map with its round score, in the order given by `teams`, when the tournament page has them. A best-of-one listed with its round score keeps it as `score`; since 28.11.2026 a best-of-one is always scored by its rounds (13:10). Some best-of-one lines settled from a tournament page before that have `score` 1:0, with the round score in `outcome.maps`; the website shows them by the rounds |
@@ -188,6 +189,7 @@ The format was frozen as **v1.0** on 23.10.2026.
 | 0.3 | 11.10.2026 | A result counts only after the first forecast; `correction_of`, `duplicate_of` |
 | 0.4 | 23.10.2026 | Map scores `outcome.maps`; matches not played as listed (`not_played`) |
 | **1.0** | **23.10.2026** | **0.4 frozen; changes follow the rules above** |
+| 1.1 | 01.12.2026 | Optional `map_played` in Bo3 forecasts: which maps get played |
 
 ## Known errors
 
