@@ -6,7 +6,7 @@
 
 [![Publish](https://github.com/hoxitoo/I.C.S.Y-predictions/actions/workflows/publish.yml/badge.svg)](https://github.com/hoxitoo/I.C.S.Y-predictions/actions/workflows/publish.yml)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
-![Model](https://img.shields.io/badge/model-team__blend__roster%200.3.0-blue)
+![Model](https://img.shields.io/badge/model-team__blend__roster%200.3.1-blue)
 ![Journal](https://img.shields.io/badge/journal-append--only-success)
 
 **English** · [Русский](README.ru.md)
@@ -38,7 +38,7 @@ Anyone can check the accuracy and calibration from the files alone: no account, 
 | **Forecast** | Probability that each team wins the series (`series_winner`); for a Bo3 since 01.12.2026 also the probability that each map of the pool gets played (`map_played`, model `map_pool` 0.1.1) |
 | **Matches** | Upcoming matches on Liquipedia where at least one team is in the top 70 of any Valve Regional Standings ranking (global, Europe, Americas, Asia). Both teams need at least 5 series in the last 180 days. Liquipedia's match list shows only the next twenty or so matches, so the matches of running events and of qualifiers are also read from the tournament pages (since 19.11.2026), and teams and results the list lags behind on are filled from them |
 | **Not forecast** | Bo2 series (they can end 1:1), matches with an unknown opponent, teams without ranked history |
-| **Model** | `team_blend_roster` 0.3.0 since 01.11.2026 (0.2.2 from 30.10.2026, 0.2.1 from 26.10.2026, 0.2.0 from 18.10.2026, 0.1.0 before), details [below](#current-model) |
+| **Model** | `team_blend_roster` 0.3.1 since 08.12.2026 (0.3.0 from 01.11.2026, 0.2.2 from 30.10.2026, 0.2.1 from 26.10.2026, 0.2.0 from 18.10.2026, 0.1.0 before), details [below](#current-model) |
 | **Schedule** | Every hour at :17 UTC, started by an external scheduler (GitHub's own schedule starts runs hours late or skips them). A match is usually forecast days ahead, as soon as both teams are known |
 | **Telegram** | [t.me/ICSYpublic](https://t.me/ICSYpublic): new forecasts and results after every run, each linked to its journal line |
 | **Weekly reports** | [`reports/weekly/`](reports/weekly/) since 19.11.2026, described below |
@@ -268,12 +268,12 @@ For reference, a coin flip scores a log loss of 0.6931 and a Brier score of 0.25
 
 ## Current model
 
-`team_blend_roster` 0.3.0 (since 01.11.2026; 0.2.2 from 30.10.2026, 0.2.1 from 26.10.2026, 0.2.0 from 18.10.2026, 0.1.0 before) combines two signals:
+`team_blend_roster` 0.3.1 (since 08.12.2026; 0.3.0 from 01.11.2026, 0.2.2 from 30.10.2026, 0.2.1 from 26.10.2026, 0.2.0 from 18.10.2026, 0.1.0 before) combines two signals:
 
 - **Roster-aware Elo.** Ratings belong to players, not to team names. A team's strength is the average rating of its five players, a newcomer starts at the level of their new teammates, and a player keeps their rating after a transfer. Line-up changes are the norm: in 79% of series at least one team had changed players in the previous 30 days. The five players are the ones the team lists for the event on Liquipedia where it is listed (new in 0.2.0), otherwise its last known line-up. Since 0.2.1 the model also reads what Liquipedia says beyond the list: players marked as substitutes or as having left are not counted, and a stand-in recorded in a note on the team ("X stands in for Y") replaces the missing player from the note's date on. A stand-in recorded nowhere is still missed.
 - **Valve Regional Standings points,** calibrated: Valve's own formula is overconfident and loses to a coin flip on log loss until its logit is scaled down.
 
-Parameters were tuned on series up to 30.06.2025 and frozen; they change only with a new model version (0.2.0 and 0.2.1 keep those of 0.1.0; 0.2.2 adds a confidence scale; 0.3.0 learns from round scores, see below).
+Parameters were tuned on series up to 30.06.2025 and frozen; they change only with a new model version (0.2.0 and 0.2.1 keep those of 0.1.0; 0.2.2 adds a confidence scale; 0.3.0 learns from round scores; 0.3.1 keeps them and learns from more newer results, see below).
 
 **Backtest of 0.1.0** (method of the first research note): out-of-sample check on Valve's series history, 01.07.2025–30.06.2026, 8,426 series where both teams have VRS points, against simple baselines:
 
@@ -309,6 +309,17 @@ With a fresh line-up the versions are equal. 0.2.0 wins where the live line-up i
 | This journal's 189 scored series before the switch, rebuilt | +0.0032 [−0.0120; +0.0175] |
 
 The gain on untouched data is smaller than in the backtest, and the journal has not shown it yet: expect a modest improvement, mostly in matches of top-70 teams.
+
+**0.3.1** keeps every parameter of 0.3.0 and changes what the ratings learn from between Valve's monthly updates. Valve publishes its series once a month; until the next update the ratings catch up only on the newer results this project collects. Until 08.12.2026 those were the results of Liquipedia's match list, about a fifth of the series played: 231 from 01.11 to 04.12.2026. Since 0.3.1 the ratings also learn from the finished series of the tournament pages, which are read for the map scores anyway: only series with a known start time, after Valve's last series, not already on the match list. Nothing was refitted. Log loss, the journal's mix of tiers, 95% bootstrap intervals:
+
+| Check | Difference |
+|---|---|
+| Backtest replaying Valve's monthly updates: three quarters of the newer series learnt against a fifth, 01–06.2026 | −0.0300 [−0.0377; −0.0227] |
+| The same, 07–10.2026 | −0.0144 [−0.0220; −0.0063] |
+| This journal's 341 scored series forecast after 01.11.2026, rebuilt with and without the tournament pages | −0.0221 [−0.0346; −0.0111] |
+| The same, against the forecasts 0.3.0 published | −0.0059 [−0.0182; +0.0058] |
+
+The gain should show mostly between teams ranked 31–70 and in regional matches: the results of top teams were already on the match list. The backtests above learnt from every newer series, so live forecasts were weaker than they suggested; this closes most of that gap.
 
 ## Sources and attribution
 
