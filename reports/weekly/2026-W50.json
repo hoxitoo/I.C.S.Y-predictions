@@ -1,0 +1,1461 @@
+{
+ "report_version": "1.1",
+ "week": "2026-W50",
+ "from": "2026-12-07T00:00:00+00:00",
+ "to": "2026-12-14T00:00:00+00:00",
+ "generated_at": "2026-12-14T00:20:05.636975+00:00",
+ "baselines": {
+  "vrs_calibrated": "Valve's expectation from VRS points, logit scaled (50% without points)",
+  "elo_name": "Elo by team name over results known before the forecast",
+  "frozen": "config/models/baselines.yaml, fitted on series before 2025-07-01"
+ },
+ "week_summary": {
+  "model": {
+   "n": 73,
+   "log_loss": {
+    "value": 0.6131,
+    "low": 0.5438,
+    "high": 0.6815
+   },
+   "brier": {
+    "value": 0.2123,
+    "low": 0.1799,
+    "high": 0.2439
+   },
+   "accuracy": {
+    "value": 0.6164,
+    "low": 0.5068,
+    "high": 0.726
+   },
+   "ece": 0.1512,
+   "favourite": {
+    "forecast": 0.6438,
+    "won": 0.6164
+   }
+  },
+  "against": {
+   "vrs_calibrated": {
+    "log_loss": 0.6259,
+    "model_minus": {
+     "value": -0.0128,
+     "low": -0.0559,
+     "high": 0.0298
+    }
+   },
+   "elo_name": {
+    "log_loss": 0.6148,
+    "model_minus": {
+     "value": -0.0017,
+     "low": -0.0628,
+     "high": 0.0545
+    }
+   },
+   "coin": {
+    "log_loss": 0.6931,
+    "model_minus": {
+     "value": -0.08,
+     "low": -0.1493,
+     "high": -0.0117
+    }
+   }
+  }
+ },
+ "to_date": {
+  "model": {
+   "n": 605,
+   "log_loss": {
+    "value": 0.6544,
+    "low": 0.6253,
+    "high": 0.6833
+   },
+   "brier": {
+    "value": 0.2314,
+    "low": 0.2183,
+    "high": 0.2448
+   },
+   "accuracy": {
+    "value": 0.6017,
+    "low": 0.562,
+    "high": 0.643
+   },
+   "ece": 0.0531,
+   "favourite": {
+    "forecast": 0.6539,
+    "won": 0.6017
+   }
+  },
+  "against": {
+   "vrs_calibrated": {
+    "log_loss": 0.6621,
+    "model_minus": {
+     "value": -0.0077,
+     "low": -0.024,
+     "high": 0.0086
+    }
+   },
+   "elo_name": {
+    "log_loss": 0.6567,
+    "model_minus": {
+     "value": -0.0023,
+     "low": -0.0209,
+     "high": 0.0172
+    }
+   },
+   "coin": {
+    "log_loss": 0.6931,
+    "model_minus": {
+     "value": -0.0388,
+     "low": -0.0679,
+     "high": -0.0098
+    }
+   }
+  }
+ },
+ "to_date_by_tier": {
+  "global_top30": {
+   "model": {
+    "n": 166,
+    "log_loss": {
+     "value": 0.6579,
+     "low": 0.6151,
+     "high": 0.702
+    },
+    "brier": {
+     "value": 0.2326,
+     "low": 0.2124,
+     "high": 0.2531
+    },
+    "accuracy": {
+     "value": 0.6205,
+     "low": 0.5482,
+     "high": 0.6988
+    },
+    "ece": 0.0187,
+    "favourite": {
+     "forecast": 0.6185,
+     "won": 0.6205
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.677,
+     "model_minus": {
+      "value": -0.019,
+      "low": -0.0466,
+      "high": 0.0084
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6692,
+     "model_minus": {
+      "value": -0.0113,
+      "low": -0.035,
+      "high": 0.0132
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.0352,
+      "low": -0.0781,
+      "high": 0.0089
+     }
+    }
+   }
+  },
+  "global_31_70": {
+   "model": {
+    "n": 172,
+    "log_loss": {
+     "value": 0.6949,
+     "low": 0.6484,
+     "high": 0.7417
+    },
+    "brier": {
+     "value": 0.2508,
+     "low": 0.2292,
+     "high": 0.2725
+    },
+    "accuracy": {
+     "value": 0.5116,
+     "low": 0.4419,
+     "high": 0.5872
+    },
+    "ece": 0.1193,
+    "favourite": {
+     "forecast": 0.627,
+     "won": 0.5116
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6966,
+     "model_minus": {
+      "value": -0.0017,
+      "low": -0.0325,
+      "high": 0.0287
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6728,
+     "model_minus": {
+      "value": 0.0221,
+      "low": -0.01,
+      "high": 0.0535
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": 0.0017,
+      "low": -0.0447,
+      "high": 0.0485
+     }
+    }
+   }
+  },
+  "regional": {
+   "model": {
+    "n": 267,
+    "log_loss": {
+     "value": 0.6261,
+     "low": 0.578,
+     "high": 0.6798
+    },
+    "brier": {
+     "value": 0.2183,
+     "low": 0.1969,
+     "high": 0.2418
+    },
+    "accuracy": {
+     "value": 0.6479,
+     "low": 0.588,
+     "high": 0.7041
+    },
+    "ece": 0.0528,
+    "favourite": {
+     "forecast": 0.6933,
+     "won": 0.6479
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6306,
+     "model_minus": {
+      "value": -0.0045,
+      "low": -0.0313,
+      "high": 0.022
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6386,
+     "model_minus": {
+      "value": -0.0125,
+      "low": -0.0475,
+      "high": 0.0214
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.067,
+      "low": -0.1151,
+      "high": -0.0133
+     }
+    }
+   }
+  }
+ },
+ "to_date_calibration": [
+  {
+   "bin_low": 0.0,
+   "bin_high": 0.1,
+   "n": 4,
+   "mean_forecast": 0.05987500000000001,
+   "observed_rate": 0.0
+  },
+  {
+   "bin_low": 0.1,
+   "bin_high": 0.2,
+   "n": 50,
+   "mean_forecast": 0.163294,
+   "observed_rate": 0.22
+  },
+  {
+   "bin_low": 0.2,
+   "bin_high": 0.30000000000000004,
+   "n": 131,
+   "mean_forecast": 0.25803282442748093,
+   "observed_rate": 0.3282442748091603
+  },
+  {
+   "bin_low": 0.30000000000000004,
+   "bin_high": 0.4,
+   "n": 207,
+   "mean_forecast": 0.34904492753623184,
+   "observed_rate": 0.37681159420289856
+  },
+  {
+   "bin_low": 0.4,
+   "bin_high": 0.5,
+   "n": 213,
+   "mean_forecast": 0.4455474178403756,
+   "observed_rate": 0.5117370892018779
+  },
+  {
+   "bin_low": 0.5,
+   "bin_high": 0.6000000000000001,
+   "n": 213,
+   "mean_forecast": 0.5544525821596245,
+   "observed_rate": 0.48826291079812206
+  },
+  {
+   "bin_low": 0.6000000000000001,
+   "bin_high": 0.7000000000000001,
+   "n": 207,
+   "mean_forecast": 0.6509550724637682,
+   "observed_rate": 0.6231884057971014
+  },
+  {
+   "bin_low": 0.7000000000000001,
+   "bin_high": 0.8,
+   "n": 130,
+   "mean_forecast": 0.7415207692307694,
+   "observed_rate": 0.6692307692307692
+  },
+  {
+   "bin_low": 0.8,
+   "bin_high": 0.9,
+   "n": 51,
+   "mean_forecast": 0.8359862745098038,
+   "observed_rate": 0.7843137254901961
+  },
+  {
+   "bin_low": 0.9,
+   "bin_high": 1.0,
+   "n": 4,
+   "mean_forecast": 0.940125,
+   "observed_rate": 1.0
+  }
+ ],
+ "series": [
+  {
+   "match_id": "03f29f1695c19c50",
+   "prediction_id": "20261204T011959Z-03f29f1695c19c50",
+   "start_time": "2026-12-06T01:00:00+00:00",
+   "settled_at": "2026-12-07T02:19:28.131593+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Marsborne",
+   "team_b": "regain",
+   "team_a_won": 0,
+   "p_model": 0.7491,
+   "p_vrs_calibrated": 0.6054,
+   "p_elo_name": 0.7331,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "0de488e6a8490840",
+   "prediction_id": "20261205T012212Z-0de488e6a8490840",
+   "start_time": "2026-12-06T22:00:00+00:00",
+   "settled_at": "2026-12-07T01:21:06.442340+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "DENDELE CS",
+   "team_b": "ShindeN",
+   "team_a_won": 0,
+   "p_model": 0.7087,
+   "p_vrs_calibrated": 0.7048,
+   "p_elo_name": 0.6916,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "586063bad8340451",
+   "prediction_id": "20261205T072019Z-586063bad8340451",
+   "start_time": "2026-12-06T22:00:00+00:00",
+   "settled_at": "2026-12-07T01:21:06.442340+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "PaiN Gaming",
+   "team_b": "Turma do Pagode",
+   "team_a_won": 1,
+   "p_model": 0.7411,
+   "p_vrs_calibrated": 0.6725,
+   "p_elo_name": 0.765,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "8d857085eff6d1ce",
+   "prediction_id": "20261205T141940Z-8d857085eff6d1ce",
+   "start_time": "2026-12-07T02:00:00+00:00",
+   "settled_at": "2026-12-07T05:19:32.344237+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team Voca",
+   "team_b": "Overtake Sector",
+   "team_a_won": 1,
+   "p_model": 0.5718,
+   "p_vrs_calibrated": 0.672,
+   "p_elo_name": 0.6799,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "e77c622a93d78c2c",
+   "prediction_id": "20261205T141940Z-e77c622a93d78c2c",
+   "start_time": "2026-12-06T02:00:00+00:00",
+   "settled_at": "2026-12-07T20:19:59.987187+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "DETONATE",
+   "team_b": "EMPIRE",
+   "team_a_won": 1,
+   "p_model": 0.6967,
+   "p_vrs_calibrated": 0.5305,
+   "p_elo_name": 0.4486,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "81c8cba40fbea7d7",
+   "prediction_id": "20261206T011954Z-81c8cba40fbea7d7",
+   "start_time": "2026-12-06T22:00:00+00:00",
+   "settled_at": "2026-12-07T02:19:28.131593+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "BARCA esports",
+   "team_b": "Procyon Team",
+   "team_a_won": 1,
+   "p_model": 0.6503,
+   "p_vrs_calibrated": 0.6353,
+   "p_elo_name": 0.6434,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7f9ac529b5ccb1f5",
+   "prediction_id": "20261206T052243Z-7f9ac529b5ccb1f5",
+   "start_time": "2026-12-07T02:00:00+00:00",
+   "settled_at": "2026-12-07T05:19:32.344237+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Marsborne",
+   "team_b": "DETONATE",
+   "team_a_won": 1,
+   "p_model": 0.6578,
+   "p_vrs_calibrated": 0.6238,
+   "p_elo_name": 0.8228,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "d1515e18e0e20a7c",
+   "prediction_id": "20261206T052243Z-d1515e18e0e20a7c",
+   "start_time": "2026-12-07T02:00:00+00:00",
+   "settled_at": "2026-12-07T20:19:59.987187+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Iowa Stormboar",
+   "team_b": "regain",
+   "team_a_won": 0,
+   "p_model": 0.3317,
+   "p_vrs_calibrated": 0.4812,
+   "p_elo_name": 0.4571,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "1088066ffe72a1de",
+   "prediction_id": "20261206T122009Z-1088066ffe72a1de",
+   "start_time": "2026-12-06T18:00:00+00:00",
+   "settled_at": "2026-12-07T00:20:00.626180+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "INFINITE",
+   "team_b": "UNiTY esports",
+   "team_a_won": 0,
+   "p_model": 0.3262,
+   "p_vrs_calibrated": 0.4636,
+   "p_elo_name": 0.2065,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "bda77559538efe6c",
+   "prediction_id": "20261206T142029Z-bda77559538efe6c",
+   "start_time": "2026-12-07T10:00:00+00:00",
+   "settled_at": "2026-12-07T12:19:35.708998+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Rooster",
+   "team_b": "KZG",
+   "team_a_won": 1,
+   "p_model": 0.4742,
+   "p_vrs_calibrated": 0.5637,
+   "p_elo_name": 0.722,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "8c8e76901db4795b",
+   "prediction_id": "20261206T142029Z-8c8e76901db4795b",
+   "start_time": "2026-12-08T10:00:00+00:00",
+   "settled_at": "2026-12-08T12:22:00.441086+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team Abyssal",
+   "team_b": "Ground Zero Gaming",
+   "team_a_won": 0,
+   "p_model": 0.5753,
+   "p_vrs_calibrated": 0.5457,
+   "p_elo_name": 0.5794,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "3420f5dedd874720",
+   "prediction_id": "20261206T192207Z-3420f5dedd874720",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T17:19:56.664333+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Kaleido Gaming",
+   "team_b": "NEXVOID",
+   "team_a_won": 1,
+   "p_model": 0.3353,
+   "p_vrs_calibrated": 0.2986,
+   "p_elo_name": 0.3243,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "37161560a640db22",
+   "prediction_id": "20261206T192207Z-37161560a640db22",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T17:19:56.664333+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Alliance",
+   "team_b": "Lazer Cats",
+   "team_a_won": 0,
+   "p_model": 0.6811,
+   "p_vrs_calibrated": 0.6171,
+   "p_elo_name": 0.7918,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "8e8f539a7ca3fe35",
+   "prediction_id": "20261206T192207Z-8e8f539a7ca3fe35",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T17:19:56.664333+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Virtus.pro",
+   "team_b": "Johnny Speeds",
+   "team_a_won": 1,
+   "p_model": 0.8181,
+   "p_vrs_calibrated": 0.7356,
+   "p_elo_name": 0.8888,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "abf7daa234a5b0d8",
+   "prediction_id": "20261206T192207Z-abf7daa234a5b0d8",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T17:19:56.664333+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "INFINITE",
+   "team_b": "Acend",
+   "team_a_won": 1,
+   "p_model": 0.4132,
+   "p_vrs_calibrated": 0.5094,
+   "p_elo_name": 0.4112,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "ee855ff6412968d3",
+   "prediction_id": "20261206T192207Z-ee855ff6412968d3",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T17:19:56.664333+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Team Nemesis",
+   "team_b": "IC Academy",
+   "team_a_won": 0,
+   "p_model": 0.7155,
+   "p_vrs_calibrated": 0.7067,
+   "p_elo_name": 0.6875,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f11d2fc8f4e43cb4",
+   "prediction_id": "20261206T192207Z-f11d2fc8f4e43cb4",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T17:19:56.664333+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Magic",
+   "team_b": "WhiteBIT Academy",
+   "team_a_won": 1,
+   "p_model": 0.4892,
+   "p_vrs_calibrated": 0.6859,
+   "p_elo_name": 0.813,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "1177ecedb6aa95a0",
+   "prediction_id": "20261207T002000Z-1177ecedb6aa95a0",
+   "start_time": "2026-12-07T14:00:00+00:00",
+   "settled_at": "2026-12-07T16:19:53.742401+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "UNiTY esports",
+   "team_b": "WhiteBIT Team",
+   "team_a_won": 1,
+   "p_model": 0.7018,
+   "p_vrs_calibrated": 0.5335,
+   "p_elo_name": 0.6977,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "d5d660977ecd0abe",
+   "prediction_id": "20261207T012106Z-d5d660977ecd0abe",
+   "start_time": "2026-12-07T22:00:00+00:00",
+   "settled_at": "2026-12-08T01:19:41.668180+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "DENDELE CS",
+   "team_b": "Alka Esports",
+   "team_a_won": 1,
+   "p_model": 0.8109,
+   "p_vrs_calibrated": 0.8531,
+   "p_elo_name": 0.9278,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7c72cf516d3a4963",
+   "prediction_id": "20261207T021928Z-7c72cf516d3a4963",
+   "start_time": "2026-12-07T22:00:00+00:00",
+   "settled_at": "2026-12-08T01:19:41.668180+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Turma do Pagode",
+   "team_b": "BARCA esports",
+   "team_a_won": 0,
+   "p_model": 0.3263,
+   "p_vrs_calibrated": 0.4116,
+   "p_elo_name": 0.3091,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "170c954ba20b98f6",
+   "prediction_id": "20261207T051932Z-170c954ba20b98f6",
+   "start_time": "2026-12-08T02:00:00+00:00",
+   "settled_at": "2026-12-08T05:21:40.691018+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Without a Roof",
+   "team_b": "Marsborne",
+   "team_a_won": 0,
+   "p_model": 0.6264,
+   "p_vrs_calibrated": 0.5533,
+   "p_elo_name": 0.5679,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "4249f5a69fde2149",
+   "prediction_id": "20261207T051932Z-4249f5a69fde2149",
+   "start_time": "2026-12-08T02:00:00+00:00",
+   "settled_at": "2026-12-08T05:21:40.691018+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Overtake Sector",
+   "team_b": "regain",
+   "team_a_won": 1,
+   "p_model": 0.6543,
+   "p_vrs_calibrated": 0.527,
+   "p_elo_name": 0.6238,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "cb053d247113efe7",
+   "prediction_id": "20261207T111946Z-cb053d247113efe7",
+   "start_time": "2026-12-07T18:00:00+00:00",
+   "settled_at": "2026-12-07T21:19:55.770068+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "FORZE Reload",
+   "team_b": "BASEMENT BOYS",
+   "team_a_won": 0,
+   "p_model": 0.5587,
+   "p_vrs_calibrated": 0.4988,
+   "p_elo_name": 0.6207,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "bc9c9444b151c1c5",
+   "prediction_id": "20261207T161953Z-bc9c9444b151c1c5",
+   "start_time": "2026-12-07T17:00:00+00:00",
+   "settled_at": "2026-12-07T20:19:59.987187+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.0",
+   "team_a": "Nuclear TigeRES",
+   "team_b": "UNiTY esports",
+   "team_a_won": 1,
+   "p_model": 0.496,
+   "p_vrs_calibrated": 0.527,
+   "p_elo_name": 0.4516,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "2dc74a345728a6be",
+   "prediction_id": "20261207T171956Z-2dc74a345728a6be",
+   "start_time": "2026-12-07T18:00:00+00:00",
+   "settled_at": "2026-12-07T20:19:59.987187+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Johnny Speeds",
+   "team_b": "Acend",
+   "team_a_won": 0,
+   "p_model": 0.3193,
+   "p_vrs_calibrated": 0.4093,
+   "p_elo_name": 0.4518,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "66091ff496a2a6b7",
+   "prediction_id": "20261207T171956Z-66091ff496a2a6b7",
+   "start_time": "2026-12-07T18:00:00+00:00",
+   "settled_at": "2026-12-07T20:19:59.987187+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Virtus.pro",
+   "team_b": "INFINITE",
+   "team_a_won": 1,
+   "p_model": 0.6889,
+   "p_vrs_calibrated": 0.6499,
+   "p_elo_name": 0.909,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7c49729f3bbebb0f",
+   "prediction_id": "20261207T171956Z-7c49729f3bbebb0f",
+   "start_time": "2026-12-07T18:00:00+00:00",
+   "settled_at": "2026-12-07T22:22:21.776556+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "WhiteBIT Academy",
+   "team_b": "Alliance",
+   "team_a_won": 1,
+   "p_model": 0.5856,
+   "p_vrs_calibrated": 0.348,
+   "p_elo_name": 0.4006,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "eac41f5810cbb552",
+   "prediction_id": "20261207T171956Z-eac41f5810cbb552",
+   "start_time": "2026-12-07T18:00:00+00:00",
+   "settled_at": "2026-12-07T22:22:21.776556+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "Magic",
+   "team_b": "Lazer Cats",
+   "team_a_won": 1,
+   "p_model": 0.7349,
+   "p_vrs_calibrated": 0.6526,
+   "p_elo_name": 0.917,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "9eba5d56cd7f7533",
+   "prediction_id": "20261207T222221Z-9eba5d56cd7f7533",
+   "start_time": "2026-12-08T09:00:00+00:00",
+   "settled_at": "2026-12-08T11:19:06.250870+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.0",
+   "team_a": "WOPA Esport",
+   "team_b": "WRAITH PCIFIC",
+   "team_a_won": 0,
+   "p_model": 0.5947,
+   "p_vrs_calibrated": 0.5434,
+   "p_elo_name": 0.5477,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c02ee146fce3338d",
+   "prediction_id": "20261208T111906Z-c02ee146fce3338d",
+   "start_time": "2026-12-08T11:30:00+00:00",
+   "settled_at": "2026-12-08T16:19:35.063587+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Natus Vincere Junior",
+   "team_b": "Prestige Esport",
+   "team_a_won": 0,
+   "p_model": 0.713,
+   "p_vrs_calibrated": 0.6048,
+   "p_elo_name": 0.6675,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c0fda1603e8f1cbc",
+   "prediction_id": "20261208T111906Z-c0fda1603e8f1cbc",
+   "start_time": "2026-12-08T14:00:00+00:00",
+   "settled_at": "2026-12-08T17:19:38.106161+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "INFINITE",
+   "team_b": "Acend",
+   "team_a_won": 1,
+   "p_model": 0.5509,
+   "p_vrs_calibrated": 0.5253,
+   "p_elo_name": 0.3975,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "fba89fb855df5e48",
+   "prediction_id": "20261208T111906Z-fba89fb855df5e48",
+   "start_time": "2026-12-08T14:00:00+00:00",
+   "settled_at": "2026-12-08T17:19:38.106161+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "IC Academy",
+   "team_b": "Team Nemesis",
+   "team_a_won": 0,
+   "p_model": 0.532,
+   "p_vrs_calibrated": 0.3702,
+   "p_elo_name": 0.3125,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "084a4bbc73387d5e",
+   "prediction_id": "20261208T111906Z-084a4bbc73387d5e",
+   "start_time": "2026-12-08T14:00:00+00:00",
+   "settled_at": "2026-12-08T17:19:38.106161+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Lazer Cats",
+   "team_b": "WhiteBIT Academy",
+   "team_a_won": 0,
+   "p_model": 0.2558,
+   "p_vrs_calibrated": 0.5018,
+   "p_elo_name": 0.2824,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "935f8a1d39603d0e",
+   "prediction_id": "20261208T111906Z-935f8a1d39603d0e",
+   "start_time": "2026-12-08T18:00:00+00:00",
+   "settled_at": "2026-12-08T22:19:18.803086+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ex-Butterfly",
+   "team_b": "DONSTU Esports",
+   "team_a_won": 0,
+   "p_model": 0.3492,
+   "p_vrs_calibrated": 0.6105,
+   "p_elo_name": 0.6452,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6a8785daf79f5e7a",
+   "prediction_id": "20261208T111906Z-6a8785daf79f5e7a",
+   "start_time": "2026-12-08T22:00:00+00:00",
+   "settled_at": "2026-12-09T00:12:35.266098+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ShindeN",
+   "team_b": "PaiN Gaming",
+   "team_a_won": 1,
+   "p_model": 0.2899,
+   "p_vrs_calibrated": 0.3768,
+   "p_elo_name": 0.3767,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "ca50e686fdb1c8b2",
+   "prediction_id": "20261208T111906Z-ca50e686fdb1c8b2",
+   "start_time": "2026-12-08T22:00:00+00:00",
+   "settled_at": "2026-12-09T00:12:35.266098+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "DENDELE CS",
+   "team_b": "BARCA esports",
+   "team_a_won": 1,
+   "p_model": 0.4965,
+   "p_vrs_calibrated": 0.6653,
+   "p_elo_name": 0.6637,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "0cb8adaca94a4529",
+   "prediction_id": "20261208T111906Z-0cb8adaca94a4529",
+   "start_time": "2026-12-09T02:00:00+00:00",
+   "settled_at": "2026-12-09T14:19:19.575980+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Overtake Sector",
+   "team_b": "Marsborne",
+   "team_a_won": 0,
+   "p_model": 0.3822,
+   "p_vrs_calibrated": 0.4288,
+   "p_elo_name": 0.3765,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "21b127f0761f4949",
+   "prediction_id": "20261208T111906Z-21b127f0761f4949",
+   "start_time": "2026-12-10T09:00:00+00:00",
+   "settled_at": "2026-12-10T11:21:57.242716+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "G2 Esports",
+   "team_b": "Ninjas in Pyjamas",
+   "team_a_won": 1,
+   "p_model": 0.5643,
+   "p_vrs_calibrated": 0.5405,
+   "p_elo_name": 0.4123,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "49447d3d3d3f2d51",
+   "prediction_id": "20261208T111906Z-49447d3d3d3f2d51",
+   "start_time": "2026-12-10T12:00:00+00:00",
+   "settled_at": "2026-12-10T15:19:35.228079+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "Natus Vincere",
+   "team_b": "FUT Esports",
+   "team_a_won": 1,
+   "p_model": 0.5071,
+   "p_vrs_calibrated": 0.5492,
+   "p_elo_name": 0.4602,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "252a31c451cfe1b1",
+   "prediction_id": "20261208T111906Z-252a31c451cfe1b1",
+   "start_time": "2026-12-10T01:00:00+00:00",
+   "settled_at": "2026-12-11T11:19:36.787092+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Marsborne",
+   "team_b": "DETONATE",
+   "team_a_won": 1,
+   "p_model": 0.7888,
+   "p_vrs_calibrated": 0.6238,
+   "p_elo_name": 0.8228,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "42f7e145e39d5092",
+   "prediction_id": "20261208T111906Z-42f7e145e39d5092",
+   "start_time": "2026-12-11T09:00:00+00:00",
+   "settled_at": "2026-12-11T12:19:41.147107+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "1w Team",
+   "team_b": "Team Vitality",
+   "team_a_won": 1,
+   "p_model": 0.396,
+   "p_vrs_calibrated": 0.3501,
+   "p_elo_name": 0.3365,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c6063e2053f07837",
+   "prediction_id": "20261208T111906Z-c6063e2053f07837",
+   "start_time": "2026-12-11T12:00:00+00:00",
+   "settled_at": "2026-12-11T18:19:30.339423+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "FURIA",
+   "team_b": "Team Spirit",
+   "team_a_won": 1,
+   "p_model": 0.645,
+   "p_vrs_calibrated": 0.5545,
+   "p_elo_name": 0.5748,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "acdd4da86543521d",
+   "prediction_id": "20261208T122200Z-acdd4da86543521d",
+   "start_time": "2026-12-09T10:00:00+00:00",
+   "settled_at": "2026-12-09T13:19:19.779115+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Team Abyssal",
+   "team_b": "Rooster",
+   "team_a_won": 1,
+   "p_model": 0.5965,
+   "p_vrs_calibrated": 0.5678,
+   "p_elo_name": 0.5785,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "059e0e480380c3e9",
+   "prediction_id": "20261208T171938Z-059e0e480380c3e9",
+   "start_time": "2026-12-08T18:00:00+00:00",
+   "settled_at": "2026-12-08T22:19:18.803086+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Magic",
+   "team_b": "INFINITE",
+   "team_a_won": 1,
+   "p_model": 0.7262,
+   "p_vrs_calibrated": 0.6813,
+   "p_elo_name": 0.9006,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "464404583588bfec",
+   "prediction_id": "20261208T171938Z-464404583588bfec",
+   "start_time": "2026-12-08T18:00:00+00:00",
+   "settled_at": "2026-12-08T22:19:18.803086+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.1",
+   "team_a": "Team Nemesis",
+   "team_b": "Betclic Apogee Esports",
+   "team_a_won": 1,
+   "p_model": 0.3542,
+   "p_vrs_calibrated": 0.5047,
+   "p_elo_name": 0.4961,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "e63fac28278e4c91",
+   "prediction_id": "20261208T171938Z-e63fac28278e4c91",
+   "start_time": "2026-12-08T18:00:00+00:00",
+   "settled_at": "2026-12-08T22:19:18.803086+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Virtus.pro",
+   "team_b": "WhiteBIT Academy",
+   "team_a_won": 0,
+   "p_model": 0.6816,
+   "p_vrs_calibrated": 0.6944,
+   "p_elo_name": 0.8274,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "5b5cf7124f6b39d4",
+   "prediction_id": "20261208T221918Z-5b5cf7124f6b39d4",
+   "start_time": "2026-12-09T14:00:00+00:00",
+   "settled_at": "2026-12-09T17:18:53.281804+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Magic",
+   "team_b": "33",
+   "team_a_won": 1,
+   "p_model": 0.6635,
+   "p_vrs_calibrated": 0.6731,
+   "p_elo_name": 0.8111,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7de8e01c2e0f1d4d",
+   "prediction_id": "20261208T221918Z-7de8e01c2e0f1d4d",
+   "start_time": "2026-12-09T14:00:00+00:00",
+   "settled_at": "2026-12-09T17:18:53.281804+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "WhiteBIT Academy",
+   "team_b": "Team Nemesis",
+   "team_a_won": 0,
+   "p_model": 0.5046,
+   "p_vrs_calibrated": 0.3652,
+   "p_elo_name": 0.335,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c018e08ad1c7a546",
+   "prediction_id": "20261209T001235Z-c018e08ad1c7a546",
+   "start_time": "2026-12-09T22:00:00+00:00",
+   "settled_at": "2026-12-10T02:19:32.165397+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.1",
+   "team_a": "PaiN Gaming",
+   "team_b": "DENDELE CS",
+   "team_a_won": 0,
+   "p_model": 0.2936,
+   "p_vrs_calibrated": 0.4121,
+   "p_elo_name": 0.3614,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "55222ecc88583ce3",
+   "prediction_id": "20261209T022207Z-55222ecc88583ce3",
+   "start_time": "2026-12-12T09:00:00+00:00",
+   "settled_at": "2026-12-12T11:19:44.197609+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Team Spirit Academy Green",
+   "team_b": "Natus Vincere Junior",
+   "team_a_won": 0,
+   "p_model": 0.2589,
+   "p_vrs_calibrated": 0.2928,
+   "p_elo_name": 0.3644,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f469d9552d7cd082",
+   "prediction_id": "20261209T113319Z-f469d9552d7cd082",
+   "start_time": "2026-12-10T09:00:00+00:00",
+   "settled_at": "2026-12-10T14:19:44.596331+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "WRAITH PCIFIC",
+   "team_b": "WOPA Esport",
+   "team_a_won": 1,
+   "p_model": 0.4746,
+   "p_vrs_calibrated": 0.4566,
+   "p_elo_name": 0.4523,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "68242443b829bb92",
+   "prediction_id": "20261209T121838Z-68242443b829bb92",
+   "start_time": "2026-12-10T02:00:00+00:00",
+   "settled_at": "2026-12-10T14:19:44.596331+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Team Voca",
+   "team_b": "Marsborne",
+   "team_a_won": 1,
+   "p_model": 0.6166,
+   "p_vrs_calibrated": 0.6472,
+   "p_elo_name": 0.5619,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "57c51f58b529e743",
+   "prediction_id": "20261209T131919Z-57c51f58b529e743",
+   "start_time": "2026-12-10T10:00:00+00:00",
+   "settled_at": "2026-12-10T14:19:44.596331+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Ground Zero Gaming",
+   "team_b": "Team Abyssal",
+   "team_a_won": 0,
+   "p_model": 0.5578,
+   "p_vrs_calibrated": 0.4543,
+   "p_elo_name": 0.4206,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "359a236d0b7cba7c",
+   "prediction_id": "20261209T171853Z-359a236d0b7cba7c",
+   "start_time": "2026-12-09T18:00:00+00:00",
+   "settled_at": "2026-12-09T20:19:46.303062+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.1",
+   "team_a": "Team Nemesis",
+   "team_b": "Magic",
+   "team_a_won": 0,
+   "p_model": 0.3973,
+   "p_vrs_calibrated": 0.4299,
+   "p_elo_name": 0.2966,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "038ef5bf2c016a80",
+   "prediction_id": "20261209T171853Z-038ef5bf2c016a80",
+   "start_time": "2026-12-09T18:00:00+00:00",
+   "settled_at": "2026-12-09T22:19:17.885385+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "WhiteBIT Academy",
+   "team_b": "33",
+   "team_a_won": 1,
+   "p_model": 0.4485,
+   "p_vrs_calibrated": 0.4718,
+   "p_elo_name": 0.5031,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c49f004fe84478da",
+   "prediction_id": "20261209T231933Z-c49f004fe84478da",
+   "start_time": "2026-12-10T15:00:00+00:00",
+   "settled_at": "2026-12-10T17:20:18.355215+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ENVY",
+   "team_b": "Johnny Speeds",
+   "team_a_won": 1,
+   "p_model": 0.7291,
+   "p_vrs_calibrated": 0.7116,
+   "p_elo_name": 0.723,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "b294600142a42f1e",
+   "prediction_id": "20261209T231933Z-b294600142a42f1e",
+   "start_time": "2026-12-11T09:00:00+00:00",
+   "settled_at": "2026-12-11T14:19:26.161709+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Nuclear TigeRES",
+   "team_b": "ex-Butterfly",
+   "team_a_won": 1,
+   "p_model": 0.8216,
+   "p_vrs_calibrated": 0.6232,
+   "p_elo_name": 0.7515,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "53cb6e839faddfff",
+   "prediction_id": "20261209T231933Z-53cb6e839faddfff",
+   "start_time": "2026-12-11T12:00:00+00:00",
+   "settled_at": "2026-12-11T18:19:30.339423+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.1",
+   "team_a": "UNiTY esports",
+   "team_b": "Phantom Esports",
+   "team_a_won": 1,
+   "p_model": 0.4295,
+   "p_vrs_calibrated": 0.4924,
+   "p_elo_name": 0.5786,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a3ed3cf97d2df0d9",
+   "prediction_id": "20261209T231933Z-a3ed3cf97d2df0d9",
+   "start_time": "2026-12-11T15:00:00+00:00",
+   "settled_at": "2026-12-11T19:19:29.710174+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "INFINITE",
+   "team_b": "Hype Tech",
+   "team_a_won": 1,
+   "p_model": 0.6759,
+   "p_vrs_calibrated": 0.5,
+   "p_elo_name": 0.2286,
+   "vrs_points_both": false
+  },
+  {
+   "match_id": "8ce1cfebe768c4eb",
+   "prediction_id": "20261209T231933Z-8ce1cfebe768c4eb",
+   "start_time": "2026-12-11T18:00:00+00:00",
+   "settled_at": "2026-12-11T21:22:02.479845+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Metizport",
+   "team_b": "DONSTU Esports",
+   "team_a_won": 1,
+   "p_model": 0.6982,
+   "p_vrs_calibrated": 0.7178,
+   "p_elo_name": 0.7515,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "d3d9784a247fe788",
+   "prediction_id": "20261210T021932Z-d3d9784a247fe788",
+   "start_time": "2026-12-10T22:00:00+00:00",
+   "settled_at": "2026-12-11T02:18:47.039420+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ShindeN",
+   "team_b": "DENDELE CS",
+   "team_a_won": 0,
+   "p_model": 0.2743,
+   "p_vrs_calibrated": 0.2977,
+   "p_elo_name": 0.304,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "190141b8477d956a",
+   "prediction_id": "20261210T021932Z-190141b8477d956a",
+   "start_time": "2026-12-12T02:00:00+00:00",
+   "settled_at": "2026-12-12T13:19:23.213243+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Overtake Sector",
+   "team_b": "NuTorious",
+   "team_a_won": 1,
+   "p_model": 0.661,
+   "p_vrs_calibrated": 0.558,
+   "p_elo_name": 0.793,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "12a6f7232ae65e39",
+   "prediction_id": "20261210T151935Z-12a6f7232ae65e39",
+   "start_time": "2026-12-12T09:00:00+00:00",
+   "settled_at": "2026-12-12T11:19:44.197609+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "G2 Esports",
+   "team_b": "Natus Vincere",
+   "team_a_won": 0,
+   "p_model": 0.4313,
+   "p_vrs_calibrated": 0.4305,
+   "p_elo_name": 0.3944,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "f8756c93fb8a032b",
+   "prediction_id": "20261211T181930Z-f8756c93fb8a032b",
+   "start_time": "2026-12-12T12:00:00+00:00",
+   "settled_at": "2026-12-12T14:19:10.875562+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "FURIA",
+   "team_b": "1w Team",
+   "team_a_won": 1,
+   "p_model": 0.6784,
+   "p_vrs_calibrated": 0.6889,
+   "p_elo_name": 0.709,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c51ee1cb7a60f2a1",
+   "prediction_id": "20261211T212202Z-c51ee1cb7a60f2a1",
+   "start_time": "2026-12-12T09:00:00+00:00",
+   "settled_at": "2026-12-12T13:19:23.213243+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Nuclear TigeRES",
+   "team_b": "Acend",
+   "team_a_won": 1,
+   "p_model": 0.7335,
+   "p_vrs_calibrated": 0.6238,
+   "p_elo_name": 0.7494,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "d64cda43cf75aad0",
+   "prediction_id": "20261211T212202Z-d64cda43cf75aad0",
+   "start_time": "2026-12-12T12:00:00+00:00",
+   "settled_at": "2026-12-12T15:19:51.919522+00:00",
+   "scope_tier": "global_31_70",
+   "model_version": "0.3.1",
+   "team_a": "ENVY",
+   "team_b": "UNiTY esports",
+   "team_a_won": 1,
+   "p_model": 0.4761,
+   "p_vrs_calibrated": 0.5953,
+   "p_elo_name": 0.4474,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "858f70d7484919be",
+   "prediction_id": "20261211T212202Z-858f70d7484919be",
+   "start_time": "2026-12-12T15:00:00+00:00",
+   "settled_at": "2026-12-12T17:22:20.658603+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Betclic Apogee Esports",
+   "team_b": "ex-RUSTEC",
+   "team_a_won": 0,
+   "p_model": 0.7045,
+   "p_vrs_calibrated": 0.6668,
+   "p_elo_name": 0.6893,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "5617d2a0715943b5",
+   "prediction_id": "20261211T212202Z-5617d2a0715943b5",
+   "start_time": "2026-12-12T18:00:00+00:00",
+   "settled_at": "2026-12-12T22:19:09.484960+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Metizport",
+   "team_b": "INFINITE",
+   "team_a_won": 0,
+   "p_model": 0.5441,
+   "p_vrs_calibrated": 0.5953,
+   "p_elo_name": 0.7193,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "bc7e34f58ec30ad1",
+   "prediction_id": "20261212T131923Z-bc7e34f58ec30ad1",
+   "start_time": "2026-12-13T02:00:00+00:00",
+   "settled_at": "2026-12-13T13:19:42.484344+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Olympus",
+   "team_b": "Overtake Sector",
+   "team_a_won": 0,
+   "p_model": 0.3036,
+   "p_vrs_calibrated": 0.3555,
+   "p_elo_name": 0.3051,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "a5c58e38dc15c51f",
+   "prediction_id": "20261212T141910Z-a5c58e38dc15c51f",
+   "start_time": "2026-12-13T06:30:00+00:00",
+   "settled_at": "2026-12-13T10:19:34.131616+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "1w Team",
+   "team_b": "G2 Esports",
+   "team_a_won": 0,
+   "p_model": 0.4686,
+   "p_vrs_calibrated": 0.4747,
+   "p_elo_name": 0.5902,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "de1aabcd3df66c00",
+   "prediction_id": "20261212T141910Z-de1aabcd3df66c00",
+   "start_time": "2026-12-13T10:00:00+00:00",
+   "settled_at": "2026-12-13T15:19:24.229308+00:00",
+   "scope_tier": "global_top30",
+   "model_version": "0.3.1",
+   "team_a": "FURIA",
+   "team_b": "Natus Vincere",
+   "team_a_won": 1,
+   "p_model": 0.6014,
+   "p_vrs_calibrated": 0.602,
+   "p_elo_name": 0.6834,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "504d08f325632dff",
+   "prediction_id": "20261212T221909Z-504d08f325632dff",
+   "start_time": "2026-12-13T11:00:00+00:00",
+   "settled_at": "2026-12-13T14:21:44.092242+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ex-RUSTEC",
+   "team_b": "Nuclear TigeRES",
+   "team_a_won": 0,
+   "p_model": 0.3532,
+   "p_vrs_calibrated": 0.3453,
+   "p_elo_name": 0.263,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "b8e65db073e6d984",
+   "prediction_id": "20261212T221909Z-b8e65db073e6d984",
+   "start_time": "2026-12-13T14:00:00+00:00",
+   "settled_at": "2026-12-13T18:20:32.921128+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ENVY",
+   "team_b": "INFINITE",
+   "team_a_won": 1,
+   "p_model": 0.6284,
+   "p_vrs_calibrated": 0.6579,
+   "p_elo_name": 0.7619,
+   "vrs_points_both": true
+  }
+ ],
+ "maps_to_date": {
+  "rows": 1183,
+  "matches": 169,
+  "model": {
+   "n": 1183,
+   "log_loss": 0.5476477788588383,
+   "brier": 0.18711059594251903,
+   "ece": 0.024837531699070145,
+   "accuracy": 0.6931530008453085
+  },
+  "popularity": {
+   "n": 1183,
+   "log_loss": 0.6319358456992442,
+   "brier": 0.22051824838546072,
+   "ece": 0.011588672865595938,
+   "accuracy": 0.6500422654268808
+  },
+  "model_minus_popularity": {
+   "value": -0.0843,
+   "low": -0.1039,
+   "high": -0.0641
+  }
+ }
+}
