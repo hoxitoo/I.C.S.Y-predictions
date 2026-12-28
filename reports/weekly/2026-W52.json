@@ -1,0 +1,546 @@
+{
+ "report_version": "1.1",
+ "week": "2026-W52",
+ "from": "2026-12-21T00:00:00+00:00",
+ "to": "2026-12-28T00:00:00+00:00",
+ "generated_at": "2026-12-28T00:20:40.667376+00:00",
+ "baselines": {
+  "vrs_calibrated": "Valve's expectation from VRS points, logit scaled (50% without points)",
+  "elo_name": "Elo by team name over results known before the forecast",
+  "frozen": "config/models/baselines.yaml, fitted on series before 2025-07-01"
+ },
+ "week_summary": {
+  "model": {
+   "n": 12,
+   "log_loss": {
+    "value": 0.8021,
+    "low": 0.5288,
+    "high": 1.0917
+   },
+   "brier": {
+    "value": 0.2953,
+    "low": 0.1752,
+    "high": 0.4166
+   },
+   "accuracy": {
+    "value": 0.4167,
+    "low": 0.1667,
+    "high": 0.6667
+   },
+   "ece": 0.4291,
+   "favourite": {
+    "forecast": 0.6792,
+    "won": 0.4167
+   }
+  },
+  "against": {
+   "vrs_calibrated": {
+    "log_loss": 0.7198,
+    "model_minus": {
+     "value": 0.0824,
+     "low": -0.0365,
+     "high": 0.1974
+    }
+   },
+   "elo_name": {
+    "log_loss": 0.7413,
+    "model_minus": {
+     "value": 0.0608,
+     "low": -0.0805,
+     "high": 0.2044
+    }
+   },
+   "coin": {
+    "log_loss": 0.6931,
+    "model_minus": {
+     "value": 0.109,
+     "low": -0.1644,
+     "high": 0.3986
+    }
+   }
+  }
+ },
+ "to_date": {
+  "model": {
+   "n": 721,
+   "log_loss": {
+    "value": 0.639,
+    "low": 0.6125,
+    "high": 0.6665
+   },
+   "brier": {
+    "value": 0.2244,
+    "low": 0.2125,
+    "high": 0.2367
+   },
+   "accuracy": {
+    "value": 0.6241,
+    "low": 0.5881,
+    "high": 0.6588
+   },
+   "ece": 0.0357,
+   "favourite": {
+    "forecast": 0.6591,
+    "won": 0.6241
+   }
+  },
+  "against": {
+   "vrs_calibrated": {
+    "log_loss": 0.6504,
+    "model_minus": {
+     "value": -0.0114,
+     "low": -0.0267,
+     "high": 0.0035
+    }
+   },
+   "elo_name": {
+    "log_loss": 0.638,
+    "model_minus": {
+     "value": 0.001,
+     "low": -0.0165,
+     "high": 0.0181
+    }
+   },
+   "coin": {
+    "log_loss": 0.6931,
+    "model_minus": {
+     "value": -0.0541,
+     "low": -0.0807,
+     "high": -0.0267
+    }
+   }
+  }
+ },
+ "to_date_by_tier": {
+  "global_top30": {
+   "model": {
+    "n": 169,
+    "log_loss": {
+     "value": 0.6592,
+     "low": 0.6179,
+     "high": 0.7002
+    },
+    "brier": {
+     "value": 0.2332,
+     "low": 0.2138,
+     "high": 0.2524
+    },
+    "accuracy": {
+     "value": 0.6213,
+     "low": 0.5503,
+     "high": 0.6923
+    },
+    "ece": 0.0273,
+    "favourite": {
+     "forecast": 0.6179,
+     "won": 0.6213
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6769,
+     "model_minus": {
+      "value": -0.0177,
+      "low": -0.0448,
+      "high": 0.0081
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6695,
+     "model_minus": {
+      "value": -0.0103,
+      "low": -0.0339,
+      "high": 0.0124
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.034,
+      "low": -0.0752,
+      "high": 0.0071
+     }
+    }
+   }
+  },
+  "global_31_70": {
+   "model": {
+    "n": 188,
+    "log_loss": {
+     "value": 0.6894,
+     "low": 0.6426,
+     "high": 0.7336
+    },
+    "brier": {
+     "value": 0.2481,
+     "low": 0.2264,
+     "high": 0.2682
+    },
+    "accuracy": {
+     "value": 0.5266,
+     "low": 0.4574,
+     "high": 0.6012
+    },
+    "ece": 0.1028,
+    "favourite": {
+     "forecast": 0.6258,
+     "won": 0.5266
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6921,
+     "model_minus": {
+      "value": -0.0027,
+      "low": -0.0324,
+      "high": 0.0261
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.673,
+     "model_minus": {
+      "value": 0.0165,
+      "low": -0.0163,
+      "high": 0.0474
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.0037,
+      "low": -0.0505,
+      "high": 0.0404
+     }
+    }
+   }
+  },
+  "regional": {
+   "model": {
+    "n": 364,
+    "log_loss": {
+     "value": 0.6036,
+     "low": 0.5613,
+     "high": 0.6473
+    },
+    "brier": {
+     "value": 0.2082,
+     "low": 0.1894,
+     "high": 0.2275
+    },
+    "accuracy": {
+     "value": 0.6758,
+     "low": 0.6264,
+     "high": 0.7225
+    },
+    "ece": 0.0293,
+    "favourite": {
+     "forecast": 0.6955,
+     "won": 0.6758
+    }
+   },
+   "against": {
+    "vrs_calibrated": {
+     "log_loss": 0.6165,
+     "model_minus": {
+      "value": -0.0129,
+      "low": -0.0356,
+      "high": 0.009
+     }
+    },
+    "elo_name": {
+     "log_loss": 0.6053,
+     "model_minus": {
+      "value": -0.0017,
+      "low": -0.0317,
+      "high": 0.0249
+     }
+    },
+    "coin": {
+     "log_loss": 0.6931,
+     "model_minus": {
+      "value": -0.0895,
+      "low": -0.1319,
+      "high": -0.0458
+     }
+    }
+   }
+  }
+ },
+ "to_date_calibration": [
+  {
+   "bin_low": 0.0,
+   "bin_high": 0.1,
+   "n": 4,
+   "mean_forecast": 0.05987500000000001,
+   "observed_rate": 0.0
+  },
+  {
+   "bin_low": 0.1,
+   "bin_high": 0.2,
+   "n": 65,
+   "mean_forecast": 0.16282307692307693,
+   "observed_rate": 0.18461538461538463
+  },
+  {
+   "bin_low": 0.2,
+   "bin_high": 0.30000000000000004,
+   "n": 171,
+   "mean_forecast": 0.25605263157894737,
+   "observed_rate": 0.2982456140350877
+  },
+  {
+   "bin_low": 0.30000000000000004,
+   "bin_high": 0.4,
+   "n": 238,
+   "mean_forecast": 0.34804033613445373,
+   "observed_rate": 0.3697478991596639
+  },
+  {
+   "bin_low": 0.4,
+   "bin_high": 0.5,
+   "n": 243,
+   "mean_forecast": 0.4457547325102881,
+   "observed_rate": 0.49382716049382713
+  },
+  {
+   "bin_low": 0.5,
+   "bin_high": 0.6000000000000001,
+   "n": 243,
+   "mean_forecast": 0.5542452674897119,
+   "observed_rate": 0.5061728395061729
+  },
+  {
+   "bin_low": 0.6000000000000001,
+   "bin_high": 0.7000000000000001,
+   "n": 238,
+   "mean_forecast": 0.6519596638655463,
+   "observed_rate": 0.6302521008403361
+  },
+  {
+   "bin_low": 0.7000000000000001,
+   "bin_high": 0.8,
+   "n": 170,
+   "mean_forecast": 0.7436176470588236,
+   "observed_rate": 0.7
+  },
+  {
+   "bin_low": 0.8,
+   "bin_high": 0.9,
+   "n": 66,
+   "mean_forecast": 0.8366136363636363,
+   "observed_rate": 0.8181818181818182
+  },
+  {
+   "bin_low": 0.9,
+   "bin_high": 1.0,
+   "n": 4,
+   "mean_forecast": 0.940125,
+   "observed_rate": 1.0
+  }
+ ],
+ "series": [
+  {
+   "match_id": "fb65c3f0aa39e9f6",
+   "prediction_id": "20261220T021937Z-fb65c3f0aa39e9f6",
+   "start_time": "2026-12-20T22:30:00+00:00",
+   "settled_at": "2026-12-21T02:12:42.394076+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "RUSH Gaming",
+   "team_b": "Underworld",
+   "team_a_won": 1,
+   "p_model": 0.742,
+   "p_vrs_calibrated": 0.6271,
+   "p_elo_name": 0.674,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7e21317a29a99734",
+   "prediction_id": "20261220T031932Z-7e21317a29a99734",
+   "start_time": "2026-12-25T15:00:00+00:00",
+   "settled_at": "2026-12-25T20:21:24.158847+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Team Nemesis",
+   "team_b": "Young27",
+   "team_a_won": 0,
+   "p_model": 0.8561,
+   "p_vrs_calibrated": 0.8456,
+   "p_elo_name": 0.8995,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "7d19861b8405fd66",
+   "prediction_id": "20261220T081927Z-7d19861b8405fd66",
+   "start_time": "2026-12-21T01:30:00+00:00",
+   "settled_at": "2026-12-21T04:18:59.856629+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Marsborne",
+   "team_b": "FarmVille",
+   "team_a_won": 1,
+   "p_model": 0.7787,
+   "p_vrs_calibrated": 0.6531,
+   "p_elo_name": 0.8399,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "609a5cc795401506",
+   "prediction_id": "20261220T151942Z-609a5cc795401506",
+   "start_time": "2026-12-21T11:30:00+00:00",
+   "settled_at": "2026-12-21T16:19:17.752521+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Glitch Agency",
+   "team_b": "Natus Vincere Junior",
+   "team_a_won": 0,
+   "p_model": 0.4527,
+   "p_vrs_calibrated": 0.2686,
+   "p_elo_name": 0.2383,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "69e0630e2a20d030",
+   "prediction_id": "20261220T221947Z-69e0630e2a20d030",
+   "start_time": "2026-12-20T22:40:00+00:00",
+   "settled_at": "2026-12-21T02:12:42.394076+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "ShindeN",
+   "team_b": "9z Team",
+   "team_a_won": 1,
+   "p_model": 0.4011,
+   "p_vrs_calibrated": 0.3254,
+   "p_elo_name": 0.4265,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6aae8625bad577f4",
+   "prediction_id": "20261221T161917Z-6aae8625bad577f4",
+   "start_time": "2026-12-23T09:00:00+00:00",
+   "settled_at": "2026-12-23T13:19:16.041299+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Fire Flux Esports",
+   "team_b": "Natus Vincere Junior",
+   "team_a_won": 1,
+   "p_model": 0.4095,
+   "p_vrs_calibrated": 0.4008,
+   "p_elo_name": 0.3478,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "d20c67ea3207b864",
+   "prediction_id": "20261223T131916Z-d20c67ea3207b864",
+   "start_time": "2026-12-23T17:15:00+00:00",
+   "settled_at": "2026-12-23T16:18:54.348626+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "DEPO",
+   "team_b": "WW TEAM",
+   "team_a_won": 0,
+   "p_model": 0.5933,
+   "p_vrs_calibrated": 0.5071,
+   "p_elo_name": 0.5604,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "065d901230141deb",
+   "prediction_id": "20261223T151931Z-065d901230141deb",
+   "start_time": "2026-12-25T15:00:00+00:00",
+   "settled_at": "2026-12-25T11:19:39.591599+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Kaleido Gaming",
+   "team_b": "Morningstar",
+   "team_a_won": 0,
+   "p_model": 0.6994,
+   "p_vrs_calibrated": 0.5417,
+   "p_elo_name": 0.4878,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "c6fb9c0d98eb6b43",
+   "prediction_id": "20261225T111939Z-c6fb9c0d98eb6b43",
+   "start_time": "2026-12-26T11:00:00+00:00",
+   "settled_at": "2026-12-26T09:21:04.631861+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Lynn Vision Gaming",
+   "team_b": "Morningstar",
+   "team_a_won": 1,
+   "p_model": 0.7265,
+   "p_vrs_calibrated": 0.8095,
+   "p_elo_name": 0.7678,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "1bdc587e71299a0a",
+   "prediction_id": "20261225T202124Z-1bdc587e71299a0a",
+   "start_time": "2026-12-26T15:00:00+00:00",
+   "settled_at": "2026-12-26T18:11:05.164400+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "WW TEAM",
+   "team_b": "Team Nemesis",
+   "team_a_won": 0,
+   "p_model": 0.247,
+   "p_vrs_calibrated": 0.2981,
+   "p_elo_name": 0.2174,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "6e9fa00e57a22c45",
+   "prediction_id": "20261226T131443Z-6e9fa00e57a22c45",
+   "start_time": "2026-12-27T11:00:00+00:00",
+   "settled_at": "2026-12-27T09:19:23.692304+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "Morningstar",
+   "team_b": "Kaleido Gaming",
+   "team_a_won": 1,
+   "p_model": 0.3113,
+   "p_vrs_calibrated": 0.4583,
+   "p_elo_name": 0.4816,
+   "vrs_points_both": true
+  },
+  {
+   "match_id": "32ec60eb3b59ca74",
+   "prediction_id": "20261226T181105Z-32ec60eb3b59ca74",
+   "start_time": "2026-12-27T12:00:00+00:00",
+   "settled_at": "2026-12-27T16:17:11.625644+00:00",
+   "scope_tier": "regional",
+   "model_version": "0.3.1",
+   "team_a": "LUNTIKI",
+   "team_b": "Team Nemesis",
+   "team_a_won": 1,
+   "p_model": 0.4243,
+   "p_vrs_calibrated": 0.5,
+   "p_elo_name": 0.327,
+   "vrs_points_both": false
+  }
+ ],
+ "maps_to_date": {
+  "rows": 1778,
+  "matches": 254,
+  "model": {
+   "n": 1778,
+   "log_loss": 0.5448750396640619,
+   "brier": 0.18609555882452192,
+   "ece": 0.02625269966254216,
+   "accuracy": 0.6946006749156356
+  },
+  "popularity": {
+   "n": 1778,
+   "log_loss": 0.6316598665743495,
+   "brier": 0.2203252671484814,
+   "ece": 0.007332452193475844,
+   "accuracy": 0.656355455568054
+  },
+  "model_minus_popularity": {
+   "value": -0.0868,
+   "low": -0.1031,
+   "high": -0.0705
+  }
+ }
+}
